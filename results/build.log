@@ -1,0 +1,947 @@
+   Compiling ox-core v2.0.33 (/home/randy/Projects/Blood/OpenXplorer-Zero/reference/native/crates/ox-core)
+   Compiling randy-wayland v0.1.0 (/home/randy/Projects/Blood/OpenXplorer-Zero/engine)
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/mod.rs:15:1
+   |
+15 | pub fn uri(p: &Path) -> String {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: requested on the command line with `-W missing-docs`
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/mod.rs:18:1
+   |
+18 | pub fn basename(p: &Path) -> String {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/catalog.rs:13:1
+   |
+13 | pub fn archive() -> ArchiveBrowser {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/catalog.rs:16:1
+   |
+16 | pub fn index(root: &Path) -> Result<SearchIndex, String> {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/catalog.rs:20:1
+   |
+20 | / pub fn build_index(
+21 | |     root: &Path,
+22 | |     path: PathBuf,
+23 | |     h: bool,
+24 | |     stop: Arc<std::sync::atomic::AtomicBool>,
+25 | | ) -> Result<u64, String> {
+   | |________________________^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/catalog.rs:82:1
+   |
+82 | / pub fn lookup(
+83 | |     root: &Path,
+84 | |     path: &Path,
+85 | |     text: &str,
+86 | |     h: bool,
+87 | | ) -> Result<Vec<super::navigation::Place>, String> {
+   | |__________________________________________________^
+
+warning: missing documentation for a function
+   --> reference/native/crates/ox-core/src/browser/catalog.rs:110:1
+    |
+110 | pub fn watch_index(root: &Path, rx: mpsc::Receiver<usize>, mut delay: usize) -> Result<(), String> {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+   --> reference/native/crates/ox-core/src/browser/catalog.rs:129:1
+    |
+129 | pub fn remove_root(root: &Path, key: &str) -> Result<(), String> {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct
+ --> reference/native/crates/ox-core/src/browser/devices.rs:6:1
+  |
+6 | pub struct Mounting {
+  | ^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+ --> reference/native/crates/ox-core/src/browser/devices.rs:7:5
+  |
+7 |     pub operation: gio::MountOperation,
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+ --> reference/native/crates/ox-core/src/browser/devices.rs:8:5
+  |
+8 |     pub stop: gio::Cancellable,
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+ --> reference/native/crates/ox-core/src/browser/devices.rs:9:5
+  |
+9 |     pub name: String,
+  |     ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/devices.rs:10:5
+   |
+10 |     pub origin: u64,
+   |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for an associated function
+  --> reference/native/crates/ox-core/src/browser/devices.rs:14:5
+   |
+14 |     pub fn new(name: String, origin: u64) -> Self {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a method
+  --> reference/native/crates/ox-core/src/browser/devices.rs:56:5
+   |
+56 |     pub fn answer(&self, field: &str, value: &str) {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for an enum
+  --> reference/native/crates/ox-core/src/browser/listing.rs:11:1
+   |
+11 | pub enum Sort {
+   | ^^^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:12:5
+   |
+12 |     Name,
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:13:5
+   |
+13 |     Date,
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:14:5
+   |
+14 |     Type,
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:15:5
+   |
+15 |     Size,
+   |     ^^^^
+
+warning: missing documentation for an enum
+  --> reference/native/crates/ox-core/src/browser/listing.rs:18:1
+   |
+18 | pub enum View {
+   | ^^^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:20:5
+   |
+20 |     Details,
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:21:5
+   |
+21 |     Compact,
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:22:5
+   |
+22 |     Grid,
+   |     ^^^^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/listing.rs:24:1
+   |
+24 | pub struct Entry {
+   | ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:25:5
+   |
+25 |     pub name: PathBuf,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:26:5
+   |
+26 |     pub dir: bool,
+   |     ^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:27:5
+   |
+27 |     pub bytes: u64,
+   |     ^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:28:5
+   |
+28 |     pub time: i64,
+   |     ^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:29:5
+   |
+29 |     pub kind: FileKind,
+   |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for an enum
+  --> reference/native/crates/ox-core/src/browser/listing.rs:32:1
+   |
+32 | pub enum FileKind {
+   | ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:33:5
+   |
+33 |     File,
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:34:5
+   |
+34 |     Audio,
+   |     ^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:35:5
+   |
+35 |     Folder,
+   |     ^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:36:5
+   |
+36 |     Archive,
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:37:5
+   |
+37 |     Code,
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:38:5
+   |
+38 |     Document,
+   |     ^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:39:5
+   |
+39 |     Pdf,
+   |     ^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:40:5
+   |
+40 |     Text,
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:41:5
+   |
+41 |     Sheet,
+   |     ^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:42:5
+   |
+42 |     Image,
+   |     ^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/listing.rs:43:5
+   |
+43 |     Video,
+   |     ^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/listing.rs:45:1
+   |
+45 | pub fn classify(p: &Path, dir: bool) -> FileKind {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/listing.rs:90:1
+   |
+90 | pub struct SearchOptions {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:91:5
+   |
+91 |     pub shallow: bool,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/listing.rs:92:5
+   |
+92 |     pub contents: bool,
+   |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+   --> reference/native/crates/ox-core/src/browser/listing.rs:94:1
+    |
+ 94 | / pub fn list(
+ 95 | |     root: &Path,
+ 96 | |     query: &str,
+ 97 | |     hidden: bool,
+...   |
+101 | |     stop: &AtomicBool,
+102 | | ) -> io::Result<Vec<Entry>> {
+    | |___________________________^
+
+warning: missing documentation for a function
+   --> reference/native/crates/ox-core/src/browser/listing.rs:156:1
+    |
+156 | pub fn text_preview(path: &Path) -> Option<Vec<String>> {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+   --> reference/native/crates/ox-core/src/browser/listing.rs:182:1
+    |
+182 | pub fn subfolders(path: &Path, h: bool) -> Vec<PathBuf> {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a constant
+ --> reference/native/crates/ox-core/src/browser/navigation.rs:4:1
+  |
+4 | pub const HOME: &str = "ox-home:///";
+  | ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a constant
+ --> reference/native/crates/ox-core/src/browser/navigation.rs:5:1
+  |
+5 | pub const FAVORITES: &str = "ox-home:///favorites";
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+ --> reference/native/crates/ox-core/src/browser/navigation.rs:6:1
+  |
+6 | pub fn is_home(key: &str) -> bool {
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:11:1
+   |
+11 | pub struct Place {
+   | ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:12:5
+   |
+12 |     pub uri: String,
+   |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:13:5
+   |
+13 |     pub name: String,
+   |     ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:14:5
+   |
+14 |     pub dir: bool,
+   |     ^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:15:5
+   |
+15 |     pub note: String,
+   |     ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for an enum
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:18:1
+   |
+18 | pub enum Visit {
+   | ^^^^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:19:5
+   |
+19 |     Folder(PathBuf),
+   |     ^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:20:5
+   |
+20 |     Location(String),
+   |     ^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:21:5
+   |
+21 |     Archive(String, String),
+   |     ^^^^^^^
+
+warning: missing documentation for a method
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:25:5
+   |
+25 |     pub fn restorable(&self) -> bool {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:40:1
+   |
+40 | pub fn add_server(items: &mut Vec<Place>, uri: String, name: String, kind: &str) {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a constant
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:73:1
+   |
+73 | pub const PC: &str = "ox:pc";
+   | ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:74:1
+   |
+74 | pub fn address(s: &str) -> bool {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:80:1
+   |
+80 | pub fn ok_name(v: &str) -> bool {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/navigation.rs:83:1
+   |
+83 | pub fn endpoint(v: &str) -> Result<String, String> {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+   --> reference/native/crates/ox-core/src/browser/navigation.rs:101:1
+    |
+101 | pub fn enumerate(key: &str, items: &mut Vec<Place>) -> Result<(), String> {
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for an enum
+  --> reference/native/crates/ox-core/src/browser/operation.rs:11:1
+   |
+11 | pub enum Job {
+   | ^^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:12:5
+   |
+12 |     Restore(Vec<String>),
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:13:5
+   |
+13 |     Purge(Vec<String>),
+   |     ^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:14:5
+   |
+14 |     Batch(Vec<PathBuf>, String),
+   |     ^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:15:5
+   |
+15 |     Compress(Vec<PathBuf>, PathBuf, String, u32),
+   |     ^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:16:5
+   |
+16 |     Link(PathBuf, PathBuf),
+   |     ^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:17:5
+   |
+17 |     Permissions(PathBuf, u32, Option<u32>, Option<u32>),
+   |     ^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:18:5
+   |
+18 |     Extract(PathBuf, PathBuf, String),
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:19:5
+   |
+19 |     New(PathBuf, String, bool),
+   |     ^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:20:5
+   |
+20 |     Rename(PathBuf, String),
+   |     ^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:21:5
+   |
+21 |     Transfer(Vec<PathBuf>, PathBuf, TransferMode),
+   |     ^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:22:5
+   |
+22 |     Planned(Box<ConflictScan>, Vec<Resolution>),
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:23:5
+   |
+23 |     Duplicate(Vec<PathBuf>),
+   |     ^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:24:5
+   |
+24 |     Reverse(UndoRecord),
+   |     ^^^^^^^
+
+warning: missing documentation for an enum
+  --> reference/native/crates/ox-core/src/browser/operation.rs:26:1
+   |
+26 | pub enum Report {
+   | ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:27:5
+   |
+27 |     Transfer(crate::transfer::TransferResult),
+   |     ^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:28:5
+   |
+28 |     Created,
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:29:5
+   |
+29 |     Renamed,
+   |     ^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:30:5
+   |
+30 |     Linked,
+   |     ^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:31:5
+   |
+31 |     Permissions,
+   |     ^^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:32:5
+   |
+32 |     Compressed(u64, u64),
+   |     ^^^^^^^^^^
+
+warning: missing documentation for a variant
+  --> reference/native/crates/ox-core/src/browser/operation.rs:33:5
+   |
+33 |     Extracted(String),
+   |     ^^^^^^^^^
+
+warning: missing documentation for a type alias
+  --> reference/native/crates/ox-core/src/browser/operation.rs:35:1
+   |
+35 | pub type Outcome = Result<(Option<UndoRecord>, Report), String>;
+   | ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/operation.rs:36:1
+   |
+36 | pub fn context(versions: &Arc<PreviousVersions>) -> OperationContext {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a method
+  --> reference/native/crates/ox-core/src/browser/operation.rs:59:5
+   |
+59 | /     pub fn run(
+60 | |         self,
+61 | |         ctx: OperationContext,
+62 | |         versions: Arc<PreviousVersions>,
+63 | |         policy: ConflictPolicy,
+64 | |         progress: impl FnMut(crate::transfer::Progress) + Send + 'static,
+65 | |     ) -> Outcome {
+   | |________________^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/profile.rs:11:1
+   |
+11 | pub struct Layout {
+   | ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:12:5
+   |
+12 |     pub paths: Vec<PathBuf>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:13:5
+   |
+13 |     pub focus: usize,
+   |     ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:14:5
+   |
+14 |     pub groups: Vec<bool>,
+   |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:15:5
+   |
+15 |     pub views: Vec<View>,
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:16:5
+   |
+16 |     pub hidden: Vec<bool>,
+   |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:17:5
+   |
+17 |     pub sorting: Vec<(Sort, bool)>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:18:5
+   |
+18 |     pub selections: Vec<Vec<PathBuf>>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:19:5
+   |
+19 |     pub scrolls: Vec<usize>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:20:5
+   |
+20 |     pub searches: Vec<String>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:21:5
+   |
+21 |     pub locations: Vec<Option<super::navigation::Visit>>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/profile.rs:25:1
+   |
+25 | pub struct Session {
+   | ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:26:5
+   |
+26 |     pub tabs: Vec<Layout>,
+   |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:27:5
+   |
+27 |     pub active: usize,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:28:5
+   |
+28 |     pub details: bool,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:29:5
+   |
+29 |     pub zoom: i32,
+   |     ^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:30:5
+   |
+30 |     pub size: (i32, i32),
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:31:5
+   |
+31 |     pub tree: bool,
+   |     ^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/profile.rs:35:1
+   |
+35 | pub struct Choices {
+   | ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:36:5
+   |
+36 |     pub default_view: Option<(View, Sort, bool, bool, bool)>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:37:5
+   |
+37 |     pub contrast: bool,
+   |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:38:5
+   |
+38 |     pub grouped: Vec<PathBuf>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:39:5
+   |
+39 |     pub boxes: bool,
+   |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:40:5
+   |
+40 |     pub hide_ext: bool,
+   |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:41:5
+   |
+41 |     pub video: bool,
+   |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:42:5
+   |
+42 |     pub details: bool,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:43:5
+   |
+43 |     pub zoom: i32,
+   |     ^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:44:5
+   |
+44 |     pub columns: u8,
+   |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:45:5
+   |
+45 |     pub tree: bool,
+   |     ^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:46:5
+   |
+46 |     pub folders: Vec<(PathBuf, View, Sort, bool, bool)>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/profile.rs:48:1
+   |
+48 | pub fn save<T: Serialize>(file: &Path, v: &T) -> io::Result<()> {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a function
+  --> reference/native/crates/ox-core/src/browser/profile.rs:56:1
+   |
+56 | pub fn read<T: serde::de::DeserializeOwned + Default>(file: &Path) -> T {
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a method
+  --> reference/native/crates/ox-core/src/browser/profile.rs:64:5
+   |
+64 |     pub fn for_path(&self, path: &Path) -> Option<(View, Sort, bool, bool, bool)> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a method
+  --> reference/native/crates/ox-core/src/browser/profile.rs:71:5
+   |
+71 | /     pub fn remember(
+72 | |         &mut self,
+73 | |         path: PathBuf,
+74 | |         view: View,
+...  |
+78 | |         grouped: bool,
+79 | |     ) {
+   | |_____^
+
+warning: missing documentation for a struct
+  --> reference/native/crates/ox-core/src/browser/profile.rs:93:1
+   |
+93 | pub struct Options {
+   | ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:94:5
+   |
+94 |     pub separate: bool,
+   |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:95:5
+   |
+95 |     pub hide_recent: bool,
+   |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:96:5
+   |
+96 |     pub shallow: bool,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:97:5
+   |
+97 |     pub search_contents: bool,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:98:5
+   |
+98 |     pub type_search: bool,
+   |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+  --> reference/native/crates/ox-core/src/browser/profile.rs:99:5
+   |
+99 |     pub split: bool,
+   |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:100:5
+    |
+100 |     pub after: bool,
+    |     ^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:101:5
+    |
+101 |     pub full_path: bool,
+    |     ^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:102:5
+    |
+102 |     pub external_archives: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:103:5
+    |
+103 |     pub level: usize,
+    |     ^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:104:5
+    |
+104 |     pub skip_trash: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:105:5
+    |
+105 |     pub confirm_close: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:106:5
+    |
+106 |     pub no_images: bool,
+    |     ^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:107:5
+    |
+107 |     pub ctrl_boxes: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:108:5
+    |
+108 |     pub no_text: bool,
+    |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:109:5
+    |
+109 |     pub classic: bool,
+    |     ^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:110:5
+    |
+110 |     pub sidebar: usize,
+    |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:111:5
+    |
+111 |     pub no_views: bool,
+    |     ^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:112:5
+    |
+112 |     pub startup_pc: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:113:5
+    |
+113 |     pub home_quick: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:114:5
+    |
+114 |     pub watch_index: bool,
+    |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:115:5
+    |
+115 |     pub network_delay: usize,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a struct field
+   --> reference/native/crates/ox-core/src/browser/profile.rs:116:5
+    |
+116 |     pub home_fold: bool,
+    |     ^^^^^^^^^^^^^^^^^^^
+
+warning: missing documentation for a method
+   --> reference/native/crates/ox-core/src/browser/profile.rs:132:5
+    |
+132 |     pub fn commit(&self, base: &Self, root: &Path) -> io::Result<Self> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `ox-core` (lib) generated 152 warnings
+   Compiling openxplorer-zero v0.1.0 (/home/randy/Projects/Blood/OpenXplorer-Zero)
+    Finished `release` profile [optimized] target(s) in 28.43s

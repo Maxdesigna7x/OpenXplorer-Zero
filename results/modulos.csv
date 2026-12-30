@@ -1,0 +1,1007 @@
+archivo_original,clasificación,destino_o_revisión_sugerida
+crates/ox-app/src/announcement.rs,GTK directo,presentación y eventos
+crates/ox-app/src/app_context/default_open.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/desktop_bookmarks.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/external_open.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/file_operations.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/known_folders.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/network_places.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/previous_versions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/recent_privacy.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/saved_searches.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/search_cache.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/app_context/write_holds.rs,GTK directo,presentación y eventos
+crates/ox-app/src/app_context.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application/auto_mount.rs,GTK directo,presentación y eventos
+crates/ox-app/src/application/clock_format.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application/command_line.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application/file_dialogs.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application/requests.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application/state.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application/stay_ready.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/application.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/archive_view/browser.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/archive_view/compress.rs,revisar sin GTK directo con ox-core,archive y browser/catalog
+crates/ox-app/src/archive_view/extract_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/archive_view/extraction.rs,revisar sin GTK directo con ox-core,archive y browser/catalog
+crates/ox-app/src/archive_view.rs,revisar sin GTK directo con ox-core,archive y browser/catalog
+crates/ox-app/src/arguments.rs,revisar sin GTK directo,arranque de Zero y rutas del sistema
+crates/ox-app/src/config.rs,revisar sin GTK directo,configuración de compilación
+crates/ox-app/src/devices.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialog/fields.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialog/frame.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialog/layer.rs,GTK directo,presentación y eventos
+crates/ox-app/src/dialog/window/probes.rs,GTK directo,presentación y eventos
+crates/ox-app/src/dialog/window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialog.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/dialogs/format_drive.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialogs/network_map.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialogs/network_protocol.rs,trasladado a browser,ox-core/src/browser/network_protocol.rs
+crates/ox-app/src/dialogs/network_sign_in/imp.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialogs/network_sign_in.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialogs/network_sign_out.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/dialogs.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/folder_view/cells/cell_owners.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/cells/custom_icon.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/cells/expander.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/cells/folder_picture.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/cells/heading_span.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/cells/item_check.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/cells/marks.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/cells/row_tooltip.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/cells/video_hover.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/cells.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/column_keys.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/column_titles.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/column_widths.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/folder_view/details/column_choice.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/details/column_fit.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/details/column_text.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/details/group_headers.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/details/select_all.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/details.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/filter.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/grid/grouped.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/grid.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/group_slots.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/folder_view/groups.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/icon_size.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/folder_view/item.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/keep_top.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/loader.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/model/sorted_items.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/model/sorters.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/model.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/recent_locations.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/reconcile.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/row_reuse.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/shown_name.rs,trasladado a browser,ox-core/src/browser/shown_name.rs
+crates/ox-app/src/folder_view/sort_roles.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/sorting.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view/tree.rs,GTK directo,presentación y eventos
+crates/ox-app/src/folder_view/watch.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/folder_view.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/history.rs,trasladado a browser,ox-core/src/browser/history.rs
+crates/ox-app/src/i18n/template_messages.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/i18n.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/icons/art.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/icons/art_image.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/icons/composition.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/icons/emblem.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/icons/file_type.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/icons/folder_art.rs,GTK directo,presentación y eventos
+crates/ox-app/src/icons/icon.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/icons/icon_style.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/icons/tint.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/icons.rs,GTK directo,presentación y eventos
+crates/ox-app/src/integration/applications.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/brave_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/changes.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/custom_command.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/editors.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/file_dialog_service.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/file_manager_service.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/host_apps.rs,revisar sin GTK directo con ox-core,integration y browser/desktop
+crates/ox-app/src/integration/launch_shortcut_service.rs,revisar sin GTK directo con ox-core,integration y browser/desktop
+crates/ox-app/src/integration/mime_backend.rs,revisar sin GTK directo con ox-core,integration y browser/desktop
+crates/ox-app/src/integration/open_with_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/shortcut_backend.rs,revisar sin GTK directo con ox-core,integration y browser/desktop
+crates/ox-app/src/integration/status.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/terminal.rs,trasladado a browser,ox-core/src/browser/terminal.rs
+crates/ox-app/src/integration/tests/flatpak.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/integration/tests.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/integration/tools.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration/type_associations.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/integration.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/launcher_progress.rs,GTK directo,presentación y eventos
+crates/ox-app/src/lib.rs,revisar sin GTK directo,organización de módulos
+crates/ox-app/src/locations.rs,revisar sin GTK directo con ox-core,location y browser/navigation
+crates/ox-app/src/main.rs,GTK directo,presentación y eventos
+crates/ox-app/src/media_details/picture.rs,revisar sin GTK directo,metadatos en ox-core y decodificador visual en Zero
+crates/ox-app/src/media_details/streams.rs,revisar sin GTK directo,metadatos en ox-core y decodificador visual en Zero
+crates/ox-app/src/media_details/tests.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/media_details.rs,GTK directo,presentación y eventos
+crates/ox-app/src/modal.rs,GTK directo,presentación y eventos
+crates/ox-app/src/network/discovery.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/network/services.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/network/sign_in_queue/tests.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/network/sign_in_queue.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/network/window_network.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/network.rs,revisar sin GTK directo,network y browser/navigation
+crates/ox-app/src/operation_session.rs,GTK directo,presentación y eventos
+crates/ox-app/src/picture_guard.rs,GTK directo,presentación y eventos
+crates/ox-app/src/places.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/change_icon.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/custom_icon/folder_picture.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/custom_icon/folder_type.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/custom_icon.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/details_rows.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/details_tab.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/drive_facts.rs,trasladado a browser,ox-core/src/browser/drive_facts.rs
+crates/ox-app/src/properties/drive_tab.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/fixed_width.rs,GTK directo,presentación y eventos
+crates/ox-app/src/properties/folder_count.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/folder_sizes.rs,revisar sin GTK directo con ox-core,"drive, sizes y permissions"
+crates/ox-app/src/properties/general_tab.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/item_window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/location_panel/applying.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/location_panel.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/metadata.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/mount_assistant/tests.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/properties/mount_assistant.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/permissions_editor/advanced.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/permissions_editor/choices.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/permissions_editor.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/restore.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/security_model.rs,trasladado a browser,ox-core/src/browser/security_model.rs
+crates/ox-app/src/properties/security_tab/advanced.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/security_tab/edit.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/security_tab.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/selection_attributes.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/selection_view.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/sharing_panel.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/size_scan_strip.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/snapshot_banner.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/snapshot_source.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/space_ring.rs,GTK directo,presentación y eventos
+crates/ox-app/src/properties/version_row.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/versions_panel.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties/window/tab_rows.rs,GTK directo,presentación y eventos
+crates/ox-app/src/properties/window/tab_strip.rs,GTK directo,presentación y eventos
+crates/ox-app/src/properties/window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/properties.rs,revisar sin GTK directo con ox-core,"drive, sizes y permissions"
+crates/ox-app/src/resize_edges.rs,GTK directo,presentación y eventos
+crates/ox-app/src/resizer_control.rs,GTK directo,presentación y eventos
+crates/ox-app/src/search/cache/local.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/cache/operations.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/cache.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/error.rs,revisar sin GTK directo con ox-core,search y browser/catalog
+crates/ox-app/src/search/folder_search.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/indexer.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/info_strip.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/pin_sync.rs,revisar sin GTK directo con ox-core,search y browser/catalog
+crates/ox-app/src/search/report.rs,revisar sin GTK directo con ox-core,search y browser/catalog
+crates/ox-app/src/search/results.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/search/source.rs,trasladado a browser,ox-core/src/browser/search_source.rs
+crates/ox-app/src/search/test_roots.rs,revisar sin GTK directo con ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/search/writes.rs,revisar sin GTK directo con ox-core,search y browser/catalog
+crates/ox-app/src/search.rs,revisar sin GTK directo,search y browser/catalog
+crates/ox-app/src/settings_page/about.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/appearance.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/archives.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/bindings.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/brave.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/building.rs,GTK directo,presentación y eventos
+crates/ox-app/src/settings_page/category_row.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/choice_list.rs,GTK directo,presentación y eventos
+crates/ox-app/src/settings_page/confirmations.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/settings_page/custom_appearance.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/default_apps/tests.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/settings_page/default_apps/view.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/default_apps.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/files_folders.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/general.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/group.rs,GTK directo,presentación y eventos
+crates/ox-app/src/settings_page/icon_appearance.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/indexed_folders/candidates.rs,revisar sin GTK directo con ox-core,search y browser/catalog
+crates/ox-app/src/settings_page/indexed_folders/commands.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/indexed_folders/root_row.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/indexed_folders/suggestions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/indexed_folders.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/indexing.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/info_bubble.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/navigation.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/pages.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/settings_page/parts.rs,GTK directo,presentación y eventos
+crates/ox-app/src/settings_page/row.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/search.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/search_rules.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/section.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/startup.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/status_card.rs,GTK directo,presentación y eventos
+crates/ox-app/src/settings_page/tests/indexing.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/settings_page/tests/moved_from_more.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/settings_page/tests/passwordless.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/settings_page/tests/redesign.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/settings_page/tests.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/settings_page/troubleshooting.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page/visuals.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_page.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/settings_store.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/snapshot/hotspots.rs,GTK directo,presentación y eventos
+crates/ox-app/src/snapshot/render.rs,GTK directo,presentación y eventos
+crates/ox-app/src/snapshot/request.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/snapshot/scene.rs,GTK directo,presentación y eventos
+crates/ox-app/src/snapshot.rs,GTK directo,presentación y eventos
+crates/ox-app/src/test_support/desktop_setting.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/harness.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/held.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/pointer.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/portal.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/python.rs,revisar sin GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/search.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support/test_opener.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/test_support.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/text_size.rs,trasladado a browser,ox-core/src/browser/text_size.rs
+crates/ox-app/src/theme/accent/setting.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/theme/accent.rs,trasladado a browser,ox-core/src/browser/accent.rs
+crates/ox-app/src/theme/appearance_button.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/theme/contrast.rs,GTK directo,presentación y eventos
+crates/ox-app/src/theme/cursor_theme.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/theme/custom.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/theme/desktop_text.rs,GTK directo,presentación y eventos
+crates/ox-app/src/theme/fonts.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/theme/providers.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/theme/stylesheets.rs,GTK directo,presentación y eventos
+crates/ox-app/src/theme/system/portal_tests.rs,GTK directo,presentación y eventos
+crates/ox-app/src/theme/system/tests.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/theme/system.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/theme.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/thumbnails/folder_preview.rs,GTK directo,presentación y eventos
+crates/ox-app/src/thumbnails/network_fs.rs,trasladado a browser,ox-core/src/browser/network_fs.rs
+crates/ox-app/src/thumbnails/service.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/thumbnails/slots.rs,GTK directo,presentación y eventos
+crates/ox-app/src/thumbnails/thumbnailers.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/thumbnails/writer.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/thumbnails.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/typeahead.rs,trasladado a browser,ox-core/src/browser/typeahead.rs
+crates/ox-app/src/update/dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/update/flatpak.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/update/launch_guard.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/update/passwordless.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/update/report.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/update/service.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/update/state.rs,revisar sin GTK directo con ox-core,update y empaquetado
+crates/ox-app/src/update/tests.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/update.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/volume_monitor.rs,GTK directo,presentación y eventos
+crates/ox-app/src/volumes.rs,trasladado a browser,ox-core/src/browser/volumes.rs
+crates/ox-app/src/window/about.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/activation/outcome.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/activation.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/active_tab.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/address_bar/crumb_input.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/address_bar/crumb_strip.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/address_bar/suggestions.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/address_bar.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/address_completion.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/address_menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/address_options.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/address_protocols.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/administrator.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/appearance.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/archive_actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/breakpoints.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/button_style.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/window/cache_folder.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/caller_window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/caption_buttons.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/choose_details.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/closing.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/command_bar/menu_group.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/command_bar/menus.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/command_bar.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/compact_density.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/compress_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/conflict_window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/connections.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/context_menu/entries.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/context_menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/copy_path.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/crumb_drop.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/crumb_menus.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/desktop_link.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_hover.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_pane/content.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_pane/contents.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_pane/media.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_pane/metadata.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/details_pane/options_menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_pane/preview_page.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/details_pane.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/directory_cache.rs,revisar sin GTK directo con ox-core,browser/listing
+crates/ox-app/src/window/disabled_reasons.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/window/disk_tools.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/drag_surface.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/drive_shortcuts.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/empty_page.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/environment.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/expand_arrows.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/expanding.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/explorer_options.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/external_requests.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/extract_into.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drag/dock_hover.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/file_drag/label.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/window/file_drag/payload.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drag.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/action.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/drive.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/launcher.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/program.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/targets/autoscroll.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/file_drop/targets/highlight.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/targets/label.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/targets/spot.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_drop/targets/tests.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/file_drop/targets.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/file_drop.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_name_extensions.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/file_ops/actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/availability.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/batch_rename.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/clipboard.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/delete.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/delete_label.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/duplicate.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/extension_confirm.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/failure_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/hide_confirm.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/inline_rename.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/jobs.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/journal.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/links.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/move_by_copying_dialog.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/name_balloon.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/name_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/names.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/new_items.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/numbered_rename.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/pasted_content.rs,revisar sin GTK directo con ox-core,clipboard y browser/exchange
+crates/ox-app/src/window/file_ops/progress.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/recycle_bin.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/rename.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/rename_conflict.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/running.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/shortcuts.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/template_menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/transfer.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/unfinished.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/file_ops/unstorable_dialog.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/file_ops/worker_question.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/file_ops.rs,revisar sin GTK directo con ox-core,ops y browser/operation
+crates/ox-app/src/window/focus_regions.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/folder_options.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_pane/parts.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_pane/view.rs,revisar sin GTK directo con ox-core,"presentación, composición o estado de la ventana"
+crates/ox-app/src/window/folder_pane/zoom.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_pane.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_preload.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_search.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_size_scan.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/folder_tree.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/full_screen.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/gestures.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/grid_keys.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/group_day.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/group_headings.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/help.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/history_menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/home_page.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/imp.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/input.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/integration_actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/item_check_boxes.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/item_dialogs.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/landing.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/link_target.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/listing_state.rs,revisar sin GTK directo,browser/listing
+crates/ox-app/src/window/live_search.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/loading/denied_folder.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/loading/disconnected.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/loading/mount_retry.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/loading/removed_folder.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/loading.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/location_view.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/menu_popover/height.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/menu_popover/inspection.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/menu_popover/items.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/menu_popover/motion.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/menu_popover.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/mount_first.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/mounting.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/navigation.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/navigation_buttons.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/network_actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/network_info_bar.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/network_session.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/network_sign_out.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/open_several.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/pane_content.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/pane_pool.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/picker/local_paths.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/picker/probe.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/picker.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/place_commands.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/place_editor.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/place_menus/tests.rs,revisar sin GTK directo con ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/place_menus.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/preferences.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/progress_window/tests.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/progress_window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/quick_access.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/quiet_tooltips.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/recycle_bin_place.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/relocated_files.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/result_location.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/rubber_band.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/run_on_open.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/saved_search.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/search_box.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/search_layout.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/search_steps.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/select_matching.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/selection.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/selection_keys.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/send_to.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/service_actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/session/split.rs,revisar sin GTK directo,session y browser/profile
+crates/ox-app/src/window/session.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/session_restore.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/settings_tab.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/share.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/shortcuts_window.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar/branches.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar/collapsing.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/sidebar/drop_spots.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar/entries.rs,revisar sin GTK directo con ox-core,places y presentación
+crates/ox-app/src/window/sidebar/menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar/model.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/sidebar/row.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar_hiding.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar_resizer.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sidebar_toggle.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/slow_click_rename.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/slow_delay.rs,revisar sin GTK directo,"presentación, composición o estado de la ventana"
+crates/ox-app/src/window/slow_location.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/snapshot_tabs.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/software_search.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/sort_actions.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/split_view.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/status_bar.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/stop_listing.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/tab_commands.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_layout/live.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_layout.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_menu.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/tab_moves/drag/source.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_moves/drag/target.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_moves/drag/tests.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tab_moves/drag.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/tab_moves.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/tab_order.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip/carried_tab.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip/drag_marks.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip/edge_scroll.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip/edges.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip/live_drag.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip/preview.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/tab_strip.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/tests/accessibility.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/address_bar.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/address_input.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/archives.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/benchmarks.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/benchmarks_extended.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/captures.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/choose_details.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/chrome.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/clipboard.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/clipboard_interop.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/clipboard_switches.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/closing.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/column_fitting.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/command_bar.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/command_bar_switch.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/compact_density.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/compact_spacing.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/context_menus.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/details_pane.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/details_preview.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/details_tab.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/devices.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/dialog_keys.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/disconnected.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/drag_and_drop.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/drag_escape.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/duplicate_tab.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/empty_folder.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/empty_folder_look.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/environment.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/expand_arrows.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/explorer_keys.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/file_name_extensions.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/file_operations.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/file_ops_captures.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/file_ops_support.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/focus.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/folder_location.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/folder_options.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/folder_tree.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/geometry.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/group_by.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/group_heading_look.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/history.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/home_page.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/icons.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/input.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/item_check_boxes.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/item_dialogs.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/landing_pages.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/late_replies.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/listing.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/look.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/middle_click.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/more_explorer_keys.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/name_conflicts.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/narrow_windows.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/network.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/network_shares.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/new_folder.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/new_text_document.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/opening.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/panes_layout.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/pointer_feedback.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/preview_pane.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/properties_width.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/recent_rows.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/recycle_bin.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/rename_question.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/renaming.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/renaming_several.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/resize_edges.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/restore_conflicts.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/right_drag.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/search.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/search_history.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/search_layout.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/search_options.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/selection.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/send_to.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/settings.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/share.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/shift_f10_keys.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/sidebar.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/sidebar_layout.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/sidebar_sections.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/slow_locations.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/split_view.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/stopping.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/support.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/tab_commands.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/tab_dragging.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/tabs.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/text_field_tab_keys.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/tiles_and_content.rs,GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/view_styles.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/views.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/worker_questions.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests/zip_folder.rs,GTK con llamadas a ox-core,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/tests.rs,revisar sin GTK directo,pruebas aisladas o recorridos Wayland
+crates/ox-app/src/window/title_bar.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/toast.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/transfer_panel/action.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/transfer_panel/failure.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/transfer_panel/question.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/transfer_panel/rate.rs,revisar sin GTK directo con ox-core,transfer y presentación de progreso
+crates/ox-app/src/window/transfer_panel/speed_graph.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/transfer_panel.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/type_applications.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/type_to_select.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/update_notice.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/version_restore.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/view_keys.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/view_options.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/view_style.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/view_zoom.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/watch_state.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/widget_tree.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/window_action.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/window_keys.rs,GTK directo,presentación y eventos
+crates/ox-app/src/window/window_size.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/zip_copies.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window/zip_folder.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-app/src/window.rs,GTK directo,presentación y eventos
+crates/ox-app/src/write_inhibitor.rs,GTK con llamadas a ox-core,separar llamadas del widget
+crates/ox-core/src/admin_copy/tests.rs,idéntico,ox-core/src/admin_copy/tests.rs
+crates/ox-core/src/admin_copy/user_mounts.rs,idéntico,ox-core/src/admin_copy/user_mounts.rs
+crates/ox-core/src/admin_copy.rs,idéntico,ox-core/src/admin_copy.rs
+crates/ox-core/src/admin_delete/command.rs,idéntico,ox-core/src/admin_delete/command.rs
+crates/ox-core/src/admin_delete/elevation.rs,idéntico,ox-core/src/admin_delete/elevation.rs
+crates/ox-core/src/admin_delete/report.rs,idéntico,ox-core/src/admin_delete/report.rs
+crates/ox-core/src/admin_delete/tests/others_can_change.rs,idéntico,ox-core/src/admin_delete/tests/others_can_change.rs
+crates/ox-core/src/admin_delete/tests/parent_path.rs,idéntico,ox-core/src/admin_delete/tests/parent_path.rs
+crates/ox-core/src/admin_delete/tests/routing.rs,idéntico,ox-core/src/admin_delete/tests/routing.rs
+crates/ox-core/src/admin_delete/tests.rs,idéntico,ox-core/src/admin_delete/tests.rs
+crates/ox-core/src/admin_delete/walk.rs,idéntico,ox-core/src/admin_delete/walk.rs
+crates/ox-core/src/admin_delete.rs,idéntico,ox-core/src/admin_delete.rs
+crates/ox-core/src/archive/browse.rs,idéntico,ox-core/src/archive/browse.rs
+crates/ox-core/src/archive/copies.rs,idéntico,ox-core/src/archive/copies.rs
+crates/ox-core/src/archive/create/chunks.rs,idéntico,ox-core/src/archive/create/chunks.rs
+crates/ox-core/src/archive/create/seven.rs,idéntico,ox-core/src/archive/create/seven.rs
+crates/ox-core/src/archive/create/tar_writer.rs,idéntico,ox-core/src/archive/create/tar_writer.rs
+crates/ox-core/src/archive/create/zip_writer.rs,idéntico,ox-core/src/archive/create/zip_writer.rs
+crates/ox-core/src/archive/create.rs,idéntico,ox-core/src/archive/create.rs
+crates/ox-core/src/archive/error.rs,idéntico,ox-core/src/archive/error.rs
+crates/ox-core/src/archive/extract/lift.rs,idéntico,ox-core/src/archive/extract/lift.rs
+crates/ox-core/src/archive/extract/limits.rs,idéntico,ox-core/src/archive/extract/limits.rs
+crates/ox-core/src/archive/extract/output.rs,idéntico,ox-core/src/archive/extract/output.rs
+crates/ox-core/src/archive/extract/plan.rs,idéntico,ox-core/src/archive/extract/plan.rs
+crates/ox-core/src/archive/extract/staging.rs,idéntico,ox-core/src/archive/extract/staging.rs
+crates/ox-core/src/archive/extract/unpack.rs,idéntico,ox-core/src/archive/extract/unpack.rs
+crates/ox-core/src/archive/extract.rs,idéntico,ox-core/src/archive/extract.rs
+crates/ox-core/src/archive/gio_reader.rs,idéntico,ox-core/src/archive/gio_reader.rs
+crates/ox-core/src/archive/member_names.rs,idéntico,ox-core/src/archive/member_names.rs
+crates/ox-core/src/archive/pool.rs,idéntico,ox-core/src/archive/pool.rs
+crates/ox-core/src/archive/preview.rs,idéntico,ox-core/src/archive/preview.rs
+crates/ox-core/src/archive/progress.rs,idéntico,ox-core/src/archive/progress.rs
+crates/ox-core/src/archive/seven_zip.rs,idéntico,ox-core/src/archive/seven_zip.rs
+crates/ox-core/src/archive/source.rs,idéntico,ox-core/src/archive/source.rs
+crates/ox-core/src/archive/tar/header.rs,idéntico,ox-core/src/archive/tar/header.rs
+crates/ox-core/src/archive/tar/zstd.rs,idéntico,ox-core/src/archive/tar/zstd.rs
+crates/ox-core/src/archive/tar.rs,idéntico,ox-core/src/archive/tar.rs
+crates/ox-core/src/archive/worker.rs,idéntico,ox-core/src/archive/worker.rs
+crates/ox-core/src/archive/zip/directory.rs,idéntico,ox-core/src/archive/zip/directory.rs
+crates/ox-core/src/archive/zip/error.rs,idéntico,ox-core/src/archive/zip/error.rs
+crates/ox-core/src/archive/zip/extra.rs,idéntico,ox-core/src/archive/zip/extra.rs
+crates/ox-core/src/archive/zip/member.rs,idéntico,ox-core/src/archive/zip/member.rs
+crates/ox-core/src/archive/zip/names.rs,idéntico,ox-core/src/archive/zip/names.rs
+crates/ox-core/src/archive/zip/python_repr.rs,idéntico,ox-core/src/archive/zip/python_repr.rs
+crates/ox-core/src/archive/zip/reader.rs,idéntico,ox-core/src/archive/zip/reader.rs
+crates/ox-core/src/archive/zip/records.rs,idéntico,ox-core/src/archive/zip/records.rs
+crates/ox-core/src/archive/zip.rs,idéntico,ox-core/src/archive/zip.rs
+crates/ox-core/src/archive.rs,idéntico,ox-core/src/archive.rs
+crates/ox-core/src/bin/openxplorer-admin-delete.rs,idéntico,ox-core/src/bin/openxplorer-admin-delete.rs
+crates/ox-core/src/bin/openxplorer-install-update.rs,idéntico,ox-core/src/bin/openxplorer-install-update.rs
+crates/ox-core/src/bin/openxplorer-mount-share.rs,idéntico,ox-core/src/bin/openxplorer-mount-share.rs
+crates/ox-core/src/checksums.rs,idéntico,ox-core/src/checksums.rs
+crates/ox-core/src/clipboard/decode.rs,idéntico,ox-core/src/clipboard/decode.rs
+crates/ox-core/src/clipboard/lines.rs,idéntico,ox-core/src/clipboard/lines.rs
+crates/ox-core/src/clipboard/pasted.rs,idéntico,ox-core/src/clipboard/pasted.rs
+crates/ox-core/src/clipboard/tests.rs,idéntico,ox-core/src/clipboard/tests.rs
+crates/ox-core/src/clipboard.rs,idéntico,ox-core/src/clipboard.rs
+crates/ox-core/src/drive.rs,idéntico,ox-core/src/drive.rs
+crates/ox-core/src/entry/attributes.rs,idéntico,ox-core/src/entry/attributes.rs
+crates/ox-core/src/entry/classify.rs,idéntico,ox-core/src/entry/classify.rs
+crates/ox-core/src/entry/enumerate.rs,idéntico,ox-core/src/entry/enumerate.rs
+crates/ox-core/src/entry/error.rs,idéntico,ox-core/src/entry/error.rs
+crates/ox-core/src/entry/extension.rs,idéntico,ox-core/src/entry/extension.rs
+crates/ox-core/src/entry/info.rs,idéntico,ox-core/src/entry/info.rs
+crates/ox-core/src/entry/inspect.rs,idéntico,ox-core/src/entry/inspect.rs
+crates/ox-core/src/entry/local_rows.rs,idéntico,ox-core/src/entry/local_rows.rs
+crates/ox-core/src/entry/meta.rs,idéntico,ox-core/src/entry/meta.rs
+crates/ox-core/src/entry/test_support.rs,idéntico,ox-core/src/entry/test_support.rs
+crates/ox-core/src/entry/thumbnail.rs,idéntico,ox-core/src/entry/thumbnail.rs
+crates/ox-core/src/entry/type_label.rs,idéntico,ox-core/src/entry/type_label.rs
+crates/ox-core/src/entry.rs,idéntico,ox-core/src/entry.rs
+crates/ox-core/src/folder_locations/check.rs,idéntico,ox-core/src/folder_locations/check.rs
+crates/ox-core/src/folder_locations/contents.rs,idéntico,ox-core/src/folder_locations/contents.rs
+crates/ox-core/src/folder_locations/history.rs,idéntico,ox-core/src/folder_locations/history.rs
+crates/ox-core/src/folder_locations/tests.rs,idéntico,ox-core/src/folder_locations/tests.rs
+crates/ox-core/src/folder_locations/updater.rs,idéntico,ox-core/src/folder_locations/updater.rs
+crates/ox-core/src/folder_locations.rs,idéntico,ox-core/src/folder_locations.rs
+crates/ox-core/src/format/explorer_text.rs,idéntico,ox-core/src/format/explorer_text.rs
+crates/ox-core/src/format/locale_pattern.rs,idéntico,ox-core/src/format/locale_pattern.rs
+crates/ox-core/src/format/relative_date.rs,idéntico,ox-core/src/format/relative_date.rs
+crates/ox-core/src/format.rs,idéntico,ox-core/src/format.rs
+crates/ox-core/src/gio_node/desktop_metadata.rs,idéntico,ox-core/src/gio_node/desktop_metadata.rs
+crates/ox-core/src/gio_node/host_trash.rs,idéntico,ox-core/src/gio_node/host_trash.rs
+crates/ox-core/src/gio_node/into_admin.rs,idéntico,ox-core/src/gio_node/into_admin.rs
+crates/ox-core/src/gio_node/kernel_copy.rs,idéntico,ox-core/src/gio_node/kernel_copy.rs
+crates/ox-core/src/gio_node/local.rs,idéntico,ox-core/src/gio_node/local.rs
+crates/ox-core/src/gio_node/local_delete/mount_tests.rs,idéntico,ox-core/src/gio_node/local_delete/mount_tests.rs
+crates/ox-core/src/gio_node/local_delete.rs,idéntico,ox-core/src/gio_node/local_delete.rs
+crates/ox-core/src/gio_node/local_tree.rs,idéntico,ox-core/src/gio_node/local_tree.rs
+crates/ox-core/src/gio_node/move_item.rs,idéntico,ox-core/src/gio_node/move_item.rs
+crates/ox-core/src/gio_node/query.rs,idéntico,ox-core/src/gio_node/query.rs
+crates/ox-core/src/gio_node/remote_delete.rs,idéntico,ox-core/src/gio_node/remote_delete.rs
+crates/ox-core/src/gio_node/removal.rs,idéntico,ox-core/src/gio_node/removal.rs
+crates/ox-core/src/gio_node/share_copy.rs,idéntico,ox-core/src/gio_node/share_copy.rs
+crates/ox-core/src/gio_node/streams.rs,idéntico,ox-core/src/gio_node/streams.rs
+crates/ox-core/src/gio_node.rs,idéntico,ox-core/src/gio_node.rs
+crates/ox-core/src/grouping.rs,idéntico,ox-core/src/grouping.rs
+crates/ox-core/src/i18n/mo.rs,idéntico,ox-core/src/i18n/mo.rs
+crates/ox-core/src/i18n/plural.rs,idéntico,ox-core/src/i18n/plural.rs
+crates/ox-core/src/i18n.rs,idéntico,ox-core/src/i18n.rs
+crates/ox-core/src/icon_packs.rs,idéntico,ox-core/src/icon_packs.rs
+crates/ox-core/src/integration/activation.rs,idéntico,ox-core/src/integration/activation.rs
+crates/ox-core/src/integration/app_catalog.rs,idéntico,ox-core/src/integration/app_catalog.rs
+crates/ox-core/src/integration/applications.rs,idéntico,ox-core/src/integration/applications.rs
+crates/ox-core/src/integration/background_portal.rs,idéntico,ox-core/src/integration/background_portal.rs
+crates/ox-core/src/integration/bluetooth_sender.rs,idéntico,ox-core/src/integration/bluetooth_sender.rs
+crates/ox-core/src/integration/brave/changes.rs,idéntico,ox-core/src/integration/brave/changes.rs
+crates/ox-core/src/integration/brave/error.rs,idéntico,ox-core/src/integration/brave/error.rs
+crates/ox-core/src/integration/brave/preferences.rs,idéntico,ox-core/src/integration/brave/preferences.rs
+crates/ox-core/src/integration/brave/process.rs,idéntico,ox-core/src/integration/brave/process.rs
+crates/ox-core/src/integration/brave/profiles.rs,idéntico,ox-core/src/integration/brave/profiles.rs
+crates/ox-core/src/integration/brave.rs,idéntico,ox-core/src/integration/brave.rs
+crates/ox-core/src/integration/default_apps/error.rs,idéntico,ox-core/src/integration/default_apps/error.rs
+crates/ox-core/src/integration/default_apps/record.rs,idéntico,ox-core/src/integration/default_apps/record.rs
+crates/ox-core/src/integration/default_apps/xdg_mime.rs,idéntico,ox-core/src/integration/default_apps/xdg_mime.rs
+crates/ox-core/src/integration/default_apps.rs,idéntico,ox-core/src/integration/default_apps.rs
+crates/ox-core/src/integration/dialog_folders.rs,idéntico,ox-core/src/integration/dialog_folders.rs
+crates/ox-core/src/integration/disk_tools.rs,idéntico,ox-core/src/integration/disk_tools.rs
+crates/ox-core/src/integration/drive_format/tests.rs,idéntico,ox-core/src/integration/drive_format/tests.rs
+crates/ox-core/src/integration/drive_format.rs,idéntico,ox-core/src/integration/drive_format.rs
+crates/ox-core/src/integration/email_portal.rs,idéntico,ox-core/src/integration/email_portal.rs
+crates/ox-core/src/integration/file_chooser_bus.rs,idéntico,ox-core/src/integration/file_chooser_bus.rs
+crates/ox-core/src/integration/file_chooser_request.rs,idéntico,ox-core/src/integration/file_chooser_request.rs
+crates/ox-core/src/integration/file_dialogs.rs,idéntico,ox-core/src/integration/file_dialogs.rs
+crates/ox-core/src/integration/file_manager_bus.rs,política D-Bus local,ox-core/src/integration/file_manager_bus.rs
+crates/ox-core/src/integration/file_manager_request.rs,idéntico,ox-core/src/integration/file_manager_request.rs
+crates/ox-core/src/integration/host_command.rs,idéntico,ox-core/src/integration/host_command.rs
+crates/ox-core/src/integration/launch_shortcut.rs,idéntico,ox-core/src/integration/launch_shortcut.rs
+crates/ox-core/src/integration/mime_type.rs,idéntico,ox-core/src/integration/mime_type.rs
+crates/ox-core/src/integration/opening.rs,idéntico,ox-core/src/integration/opening.rs
+crates/ox-core/src/integration/private_file.rs,idéntico,ox-core/src/integration/private_file.rs
+crates/ox-core/src/integration/program.rs,idéntico,ox-core/src/integration/program.rs
+crates/ox-core/src/integration/reveal.rs,idéntico,ox-core/src/integration/reveal.rs
+crates/ox-core/src/integration/sandbox.rs,idéntico,ox-core/src/integration/sandbox.rs
+crates/ox-core/src/integration/terminal/command.rs,idéntico,ox-core/src/integration/terminal/command.rs
+crates/ox-core/src/integration/terminal/directory.rs,idéntico,ox-core/src/integration/terminal/directory.rs
+crates/ox-core/src/integration/terminal/emulator.rs,idéntico,ox-core/src/integration/terminal/emulator.rs
+crates/ox-core/src/integration/terminal/error.rs,idéntico,ox-core/src/integration/terminal/error.rs
+crates/ox-core/src/integration/terminal/launch.rs,idéntico,ox-core/src/integration/terminal/launch.rs
+crates/ox-core/src/integration/terminal/preference.rs,idéntico,ox-core/src/integration/terminal/preference.rs
+crates/ox-core/src/integration/terminal.rs,idéntico,ox-core/src/integration/terminal.rs
+crates/ox-core/src/integration/worker.rs,idéntico,ox-core/src/integration/worker.rs
+crates/ox-core/src/integration.rs,idéntico,ox-core/src/integration.rs
+crates/ox-core/src/lib.rs,exportación browser,ox-core/src/lib.rs
+crates/ox-core/src/location/archive_location.rs,idéntico,ox-core/src/location/archive_location.rs
+crates/ox-core/src/location/classify.rs,idéntico,ox-core/src/location/classify.rs
+crates/ox-core/src/location/device_uri.rs,idéntico,ox-core/src/location/device_uri.rs
+crates/ox-core/src/location/display.rs,idéntico,ox-core/src/location/display.rs
+crates/ox-core/src/location/names.rs,idéntico,ox-core/src/location/names.rs
+crates/ox-core/src/location/normalise/remote.rs,idéntico,ox-core/src/location/normalise/remote.rs
+crates/ox-core/src/location/normalise.rs,idéntico,ox-core/src/location/normalise.rs
+crates/ox-core/src/location/parts.rs,idéntico,ox-core/src/location/parts.rs
+crates/ox-core/src/location/text.rs,idéntico,ox-core/src/location/text.rs
+crates/ox-core/src/location/virtual_place.rs,idéntico,ox-core/src/location/virtual_place.rs
+crates/ox-core/src/location.rs,idéntico,ox-core/src/location.rs
+crates/ox-core/src/network/credential.rs,idéntico,ox-core/src/network/credential.rs
+crates/ox-core/src/network/credential_store.rs,idéntico,ox-core/src/network/credential_store.rs
+crates/ox-core/src/network/discovery.rs,idéntico,ox-core/src/network/discovery.rs
+crates/ox-core/src/network/error.rs,idéntico,ox-core/src/network/error.rs
+crates/ox-core/src/network/keyring.rs,idéntico,ox-core/src/network/keyring.rs
+crates/ox-core/src/network/local_path.rs,idéntico,ox-core/src/network/local_path.rs
+crates/ox-core/src/network/mount_helper/arguments.rs,idéntico,ox-core/src/network/mount_helper/arguments.rs
+crates/ox-core/src/network/mount_helper/host.rs,idéntico,ox-core/src/network/mount_helper/host.rs
+crates/ox-core/src/network/mount_helper/setup.rs,idéntico,ox-core/src/network/mount_helper/setup.rs
+crates/ox-core/src/network/mount_helper/terminal.rs,idéntico,ox-core/src/network/mount_helper/terminal.rs
+crates/ox-core/src/network/mount_helper/tests/concurrency.rs,idéntico,ox-core/src/network/mount_helper/tests/concurrency.rs
+crates/ox-core/src/network/mount_helper/tests/files.rs,idéntico,ox-core/src/network/mount_helper/tests/files.rs
+crates/ox-core/src/network/mount_helper/tests/removal.rs,idéntico,ox-core/src/network/mount_helper/tests/removal.rs
+crates/ox-core/src/network/mount_helper/tests/setup.rs,idéntico,ox-core/src/network/mount_helper/tests/setup.rs
+crates/ox-core/src/network/mount_helper/tests.rs,idéntico,ox-core/src/network/mount_helper/tests.rs
+crates/ox-core/src/network/mount_helper.rs,idéntico,ox-core/src/network/mount_helper.rs
+crates/ox-core/src/network/mount_plan/tests.rs,idéntico,ox-core/src/network/mount_plan/tests.rs
+crates/ox-core/src/network/mount_plan.rs,idéntico,ox-core/src/network/mount_plan.rs
+crates/ox-core/src/network/mount_table/tests.rs,idéntico,ox-core/src/network/mount_table/tests.rs
+crates/ox-core/src/network/mount_table.rs,idéntico,ox-core/src/network/mount_table.rs
+crates/ox-core/src/network/mounting/tests.rs,idéntico,ox-core/src/network/mounting/tests.rs
+crates/ox-core/src/network/mounting.rs,idéntico,ox-core/src/network/mounting.rs
+crates/ox-core/src/network/prompts/answer.rs,idéntico,ox-core/src/network/prompts/answer.rs
+crates/ox-core/src/network/prompts/challenge.rs,idéntico,ox-core/src/network/prompts/challenge.rs
+crates/ox-core/src/network/prompts/operation.rs,idéntico,ox-core/src/network/prompts/operation.rs
+crates/ox-core/src/network/prompts/password.rs,idéntico,ox-core/src/network/prompts/password.rs
+crates/ox-core/src/network/prompts/state.rs,idéntico,ox-core/src/network/prompts/state.rs
+crates/ox-core/src/network/prompts/tests.rs,idéntico,ox-core/src/network/prompts/tests.rs
+crates/ox-core/src/network/prompts.rs,idéntico,ox-core/src/network/prompts.rs
+crates/ox-core/src/network/recent_servers.rs,idéntico,ox-core/src/network/recent_servers.rs
+crates/ox-core/src/network/secret_service.rs,idéntico,ox-core/src/network/secret_service.rs
+crates/ox-core/src/network/server.rs,idéntico,ox-core/src/network/server.rs
+crates/ox-core/src/network/session_credentials/tests.rs,idéntico,ox-core/src/network/session_credentials/tests.rs
+crates/ox-core/src/network/session_credentials.rs,idéntico,ox-core/src/network/session_credentials.rs
+crates/ox-core/src/network/sign_out/tests.rs,idéntico,ox-core/src/network/sign_out/tests.rs
+crates/ox-core/src/network/sign_out.rs,idéntico,ox-core/src/network/sign_out.rs
+crates/ox-core/src/network/test_support.rs,idéntico,ox-core/src/network/test_support.rs
+crates/ox-core/src/network/usershare.rs,idéntico,ox-core/src/network/usershare.rs
+crates/ox-core/src/network/visited.rs,idéntico,ox-core/src/network/visited.rs
+crates/ox-core/src/network/volumes.rs,idéntico,ox-core/src/network/volumes.rs
+crates/ox-core/src/network.rs,idéntico,ox-core/src/network.rs
+crates/ox-core/src/ops/batch_rename.rs,idéntico,ox-core/src/ops/batch_rename.rs
+crates/ox-core/src/ops/changed_copies.rs,idéntico,ox-core/src/ops/changed_copies.rs
+crates/ox-core/src/ops/conflicts.rs,idéntico,ox-core/src/ops/conflicts.rs
+crates/ox-core/src/ops/context.rs,idéntico,ox-core/src/ops/context.rs
+crates/ox-core/src/ops/create.rs,idéntico,ox-core/src/ops/create.rs
+crates/ox-core/src/ops/delete_plan.rs,idéntico,ox-core/src/ops/delete_plan.rs
+crates/ox-core/src/ops/device_queue.rs,idéntico,ox-core/src/ops/device_queue.rs
+crates/ox-core/src/ops/duplicate.rs,idéntico,ox-core/src/ops/duplicate.rs
+crates/ox-core/src/ops/error.rs,idéntico,ox-core/src/ops/error.rs
+crates/ox-core/src/ops/folder_groups.rs,idéntico,ox-core/src/ops/folder_groups.rs
+crates/ox-core/src/ops/journal.rs,idéntico,ox-core/src/ops/journal.rs
+crates/ox-core/src/ops/links.rs,idéntico,ox-core/src/ops/links.rs
+crates/ox-core/src/ops/new_from_template.rs,idéntico,ox-core/src/ops/new_from_template.rs
+crates/ox-core/src/ops/numbered_rename.rs,idéntico,ox-core/src/ops/numbered_rename.rs
+crates/ox-core/src/ops/pasted_file.rs,idéntico,ox-core/src/ops/pasted_file.rs
+crates/ox-core/src/ops/progress.rs,idéntico,ox-core/src/ops/progress.rs
+crates/ox-core/src/ops/recycle_bin.rs,idéntico,ox-core/src/ops/recycle_bin.rs
+crates/ox-core/src/ops/recycle_bin_drag.rs,idéntico,ox-core/src/ops/recycle_bin_drag.rs
+crates/ox-core/src/ops/recycle_bin_storage.rs,idéntico,ox-core/src/ops/recycle_bin_storage.rs
+crates/ox-core/src/ops/rename.rs,idéntico,ox-core/src/ops/rename.rs
+crates/ox-core/src/ops/report.rs,idéntico,ox-core/src/ops/report.rs
+crates/ox-core/src/ops/resolved_transfer.rs,idéntico,ox-core/src/ops/resolved_transfer.rs
+crates/ox-core/src/ops/restore_conflicts.rs,idéntico,ox-core/src/ops/restore_conflicts.rs
+crates/ox-core/src/ops/results.rs,idéntico,ox-core/src/ops/results.rs
+crates/ox-core/src/ops/run_transfer.rs,idéntico,ox-core/src/ops/run_transfer.rs
+crates/ox-core/src/ops/shortcuts.rs,idéntico,ox-core/src/ops/shortcuts.rs
+crates/ox-core/src/ops/tab_transfer/messages.rs,idéntico,ox-core/src/ops/tab_transfer/messages.rs
+crates/ox-core/src/ops/tab_transfer.rs,idéntico,ox-core/src/ops/tab_transfer.rs
+crates/ox-core/src/ops/templates.rs,idéntico,ox-core/src/ops/templates.rs
+crates/ox-core/src/ops/undo.rs,idéntico,ox-core/src/ops/undo.rs
+crates/ox-core/src/ops/undo_apply.rs,idéntico,ox-core/src/ops/undo_apply.rs
+crates/ox-core/src/ops/unfinished.rs,idéntico,ox-core/src/ops/unfinished.rs
+crates/ox-core/src/ops.rs,idéntico,ox-core/src/ops.rs
+crates/ox-core/src/permissions/accounts.rs,idéntico,ox-core/src/permissions/accounts.rs
+crates/ox-core/src/permissions.rs,idéntico,ox-core/src/permissions.rs
+crates/ox-core/src/places/desktop_bookmarks.rs,idéntico,ox-core/src/places/desktop_bookmarks.rs
+crates/ox-core/src/places/known_folders.rs,idéntico,ox-core/src/places/known_folders.rs
+crates/ox-core/src/places/network.rs,idéntico,ox-core/src/places/network.rs
+crates/ox-core/src/places/quick_access.rs,idéntico,ox-core/src/places/quick_access.rs
+crates/ox-core/src/places/user_dirs.rs,idéntico,ox-core/src/places/user_dirs.rs
+crates/ox-core/src/places.rs,idéntico,ox-core/src/places.rs
+crates/ox-core/src/private_storage/replace.rs,idéntico,ox-core/src/private_storage/replace.rs
+crates/ox-core/src/private_storage.rs,idéntico,ox-core/src/private_storage.rs
+crates/ox-core/src/random.rs,idéntico,ox-core/src/random.rs
+crates/ox-core/src/safe_walk.rs,idéntico,ox-core/src/safe_walk.rs
+crates/ox-core/src/search/cache_tests.rs,idéntico,ox-core/src/search/cache_tests.rs
+crates/ox-core/src/search/commands.rs,idéntico,ox-core/src/search/commands.rs
+crates/ox-core/src/search/compact.rs,idéntico,ox-core/src/search/compact.rs
+crates/ox-core/src/search/contents.rs,idéntico,ox-core/src/search/contents.rs
+crates/ox-core/src/search/crawl.rs,idéntico,ox-core/src/search/crawl.rs
+crates/ox-core/src/search/disks.rs,idéntico,ox-core/src/search/disks.rs
+crates/ox-core/src/search/error.rs,idéntico,ox-core/src/search/error.rs
+crates/ox-core/src/search/facets.rs,idéntico,ox-core/src/search/facets.rs
+crates/ox-core/src/search/fixtures.rs,idéntico,ox-core/src/search/fixtures.rs
+crates/ox-core/src/search/frequent.rs,idéntico,ox-core/src/search/frequent.rs
+crates/ox-core/src/search/hit.rs,idéntico,ox-core/src/search/hit.rs
+crates/ox-core/src/search/index.rs,idéntico,ox-core/src/search/index.rs
+crates/ox-core/src/search/limits.rs,idéntico,ox-core/src/search/limits.rs
+crates/ox-core/src/search/live.rs,idéntico,ox-core/src/search/live.rs
+crates/ox-core/src/search/mounts.rs,idéntico,ox-core/src/search/mounts.rs
+crates/ox-core/src/search/ownership.rs,idéntico,ox-core/src/search/ownership.rs
+crates/ox-core/src/search/pattern.rs,idéntico,ox-core/src/search/pattern.rs
+crates/ox-core/src/search/pins.rs,idéntico,ox-core/src/search/pins.rs
+crates/ox-core/src/search/policy.rs,idéntico,ox-core/src/search/policy.rs
+crates/ox-core/src/search/query.rs,idéntico,ox-core/src/search/query.rs
+crates/ox-core/src/search/reader.rs,idéntico,ox-core/src/search/reader.rs
+crates/ox-core/src/search/requests.rs,idéntico,ox-core/src/search/requests.rs
+crates/ox-core/src/search/root.rs,idéntico,ox-core/src/search/root.rs
+crates/ox-core/src/search/rules.rs,idéntico,ox-core/src/search/rules.rs
+crates/ox-core/src/search/saved.rs,idéntico,ox-core/src/search/saved.rs
+crates/ox-core/src/search/scan.rs,idéntico,ox-core/src/search/scan.rs
+crates/ox-core/src/search/schema.rs,idéntico,ox-core/src/search/schema.rs
+crates/ox-core/src/search/service.rs,idéntico,ox-core/src/search/service.rs
+crates/ox-core/src/search/service_tests.rs,idéntico,ox-core/src/search/service_tests.rs
+crates/ox-core/src/search/state.rs,idéntico,ox-core/src/search/state.rs
+crates/ox-core/src/search/syntax.rs,idéntico,ox-core/src/search/syntax.rs
+crates/ox-core/src/search/text.rs,idéntico,ox-core/src/search/text.rs
+crates/ox-core/src/search/tick.rs,idéntico,ox-core/src/search/tick.rs
+crates/ox-core/src/search/update.rs,idéntico,ox-core/src/search/update.rs
+crates/ox-core/src/search/watch.rs,idéntico,ox-core/src/search/watch.rs
+crates/ox-core/src/search.rs,idéntico,ox-core/src/search.rs
+crates/ox-core/src/service_actions/command.rs,idéntico,ox-core/src/service_actions/command.rs
+crates/ox-core/src/service_actions.rs,idéntico,ox-core/src/service_actions.rs
+crates/ox-core/src/session/error.rs,idéntico,ox-core/src/session/error.rs
+crates/ox-core/src/session/file_manager.rs,idéntico,ox-core/src/session/file_manager.rs
+crates/ox-core/src/session/saved.rs,idéntico,ox-core/src/session/saved.rs
+crates/ox-core/src/session/tab.rs,idéntico,ox-core/src/session/tab.rs
+crates/ox-core/src/session.rs,idéntico,ox-core/src/session.rs
+crates/ox-core/src/settings/appearance.rs,idéntico,ox-core/src/settings/appearance.rs
+crates/ox-core/src/settings/choices.rs,idéntico,ox-core/src/settings/choices.rs
+crates/ox-core/src/settings/error.rs,idéntico,ox-core/src/settings/error.rs
+crates/ox-core/src/settings/labels.rs,idéntico,ox-core/src/settings/labels.rs
+crates/ox-core/src/settings/model.rs,idéntico,ox-core/src/settings/model.rs
+crates/ox-core/src/settings/mutate.rs,idéntico,ox-core/src/settings/mutate.rs
+crates/ox-core/src/settings/pane_options.rs,idéntico,ox-core/src/settings/pane_options.rs
+crates/ox-core/src/settings/preferences.rs,idéntico,ox-core/src/settings/preferences.rs
+crates/ox-core/src/settings/python_conversions.rs,idéntico,ox-core/src/settings/python_conversions.rs
+crates/ox-core/src/settings/read.rs,idéntico,ox-core/src/settings/read.rs
+crates/ox-core/src/settings/save.rs,idéntico,ox-core/src/settings/save.rs
+crates/ox-core/src/settings/search_options.rs,idéntico,ox-core/src/settings/search_options.rs
+crates/ox-core/src/settings/stored_location.rs,idéntico,ox-core/src/settings/stored_location.rs
+crates/ox-core/src/settings/test_support.rs,idéntico,ox-core/src/settings/test_support.rs
+crates/ox-core/src/settings/tests/preferences.rs,idéntico,ox-core/src/settings/tests/preferences.rs
+crates/ox-core/src/settings/tests/storage.rs,idéntico,ox-core/src/settings/tests/storage.rs
+crates/ox-core/src/settings/tests.rs,idéntico,ox-core/src/settings/tests.rs
+crates/ox-core/src/settings/tree_options.rs,idéntico,ox-core/src/settings/tree_options.rs
+crates/ox-core/src/settings/view_options.rs,idéntico,ox-core/src/settings/view_options.rs
+crates/ox-core/src/settings/view_properties.rs,idéntico,ox-core/src/settings/view_properties.rs
+crates/ox-core/src/settings.rs,idéntico,ox-core/src/settings.rs
+crates/ox-core/src/sizes/error.rs,idéntico,ox-core/src/sizes/error.rs
+crates/ox-core/src/sizes/gio_provider.rs,idéntico,ox-core/src/sizes/gio_provider.rs
+crates/ox-core/src/sizes/local_provider.rs,idéntico,ox-core/src/sizes/local_provider.rs
+crates/ox-core/src/sizes/mounts.rs,idéntico,ox-core/src/sizes/mounts.rs
+crates/ox-core/src/sizes/provider.rs,idéntico,ox-core/src/sizes/provider.rs
+crates/ox-core/src/sizes/result.rs,idéntico,ox-core/src/sizes/result.rs
+crates/ox-core/src/sizes/run.rs,idéntico,ox-core/src/sizes/run.rs
+crates/ox-core/src/sizes/scan.rs,idéntico,ox-core/src/sizes/scan.rs
+crates/ox-core/src/sizes.rs,idéntico,ox-core/src/sizes.rs
+crates/ox-core/src/test_support.rs,idéntico,ox-core/src/test_support.rs
+crates/ox-core/src/transfer/batch.rs,idéntico,ox-core/src/transfer/batch.rs
+crates/ox-core/src/transfer/cancellation.rs,idéntico,ox-core/src/transfer/cancellation.rs
+crates/ox-core/src/transfer/commit.rs,idéntico,ox-core/src/transfer/commit.rs
+crates/ox-core/src/transfer/conflicts.rs,idéntico,ox-core/src/transfer/conflicts.rs
+crates/ox-core/src/transfer/containment.rs,idéntico,ox-core/src/transfer/containment.rs
+crates/ox-core/src/transfer/copy.rs,idéntico,ox-core/src/transfer/copy.rs
+crates/ox-core/src/transfer/deletion_progress.rs,idéntico,ox-core/src/transfer/deletion_progress.rs
+crates/ox-core/src/transfer/engine.rs,idéntico,ox-core/src/transfer/engine.rs
+crates/ox-core/src/transfer/error.rs,idéntico,ox-core/src/transfer/error.rs
+crates/ox-core/src/transfer/gone_drive.rs,idéntico,ox-core/src/transfer/gone_drive.rs
+crates/ox-core/src/transfer/guard.rs,idéntico,ox-core/src/transfer/guard.rs
+crates/ox-core/src/transfer/item_failure.rs,idéntico,ox-core/src/transfer/item_failure.rs
+crates/ox-core/src/transfer/journal.rs,idéntico,ox-core/src/transfer/journal.rs
+crates/ox-core/src/transfer/labels.rs,idéntico,ox-core/src/transfer/labels.rs
+crates/ox-core/src/transfer/limits.rs,idéntico,ox-core/src/transfer/limits.rs
+crates/ox-core/src/transfer/modes.rs,idéntico,ox-core/src/transfer/modes.rs
+crates/ox-core/src/transfer/move_by_copying.rs,idéntico,ox-core/src/transfer/move_by_copying.rs
+crates/ox-core/src/transfer/names.rs,idéntico,ox-core/src/transfer/names.rs
+crates/ox-core/src/transfer/node.rs,idéntico,ox-core/src/transfer/node.rs
+crates/ox-core/src/transfer/options.rs,idéntico,ox-core/src/transfer/options.rs
+crates/ox-core/src/transfer/parallel.rs,idéntico,ox-core/src/transfer/parallel.rs
+crates/ox-core/src/transfer/relisting.rs,idéntico,ox-core/src/transfer/relisting.rs
+crates/ox-core/src/transfer/request.rs,idéntico,ox-core/src/transfer/request.rs
+crates/ox-core/src/transfer/share_listing.rs,idéntico,ox-core/src/transfer/share_listing.rs
+crates/ox-core/src/transfer/source_removal.rs,idéntico,ox-core/src/transfer/source_removal.rs
+crates/ox-core/src/transfer/staged_copy.rs,idéntico,ox-core/src/transfer/staged_copy.rs
+crates/ox-core/src/transfer/staged_name.rs,idéntico,ox-core/src/transfer/staged_name.rs
+crates/ox-core/src/transfer/staging.rs,idéntico,ox-core/src/transfer/staging.rs
+crates/ox-core/src/transfer/stream_copy.rs,idéntico,ox-core/src/transfer/stream_copy.rs
+crates/ox-core/src/transfer/throttle.rs,idéntico,ox-core/src/transfer/throttle.rs
+crates/ox-core/src/transfer/types.rs,idéntico,ox-core/src/transfer/types.rs
+crates/ox-core/src/transfer/unstorable.rs,idéntico,ox-core/src/transfer/unstorable.rs
+crates/ox-core/src/transfer.rs,idéntico,ox-core/src/transfer.rs
+crates/ox-core/src/tree_cache.rs,idéntico,ox-core/src/tree_cache.rs
+crates/ox-core/src/update/diagnosis.rs,idéntico,ox-core/src/update/diagnosis.rs
+crates/ox-core/src/update/download.rs,idéntico,ox-core/src/update/download.rs
+crates/ox-core/src/update/error.rs,idéntico,ox-core/src/update/error.rs
+crates/ox-core/src/update/github.rs,idéntico,ox-core/src/update/github.rs
+crates/ox-core/src/update/helper_report.rs,idéntico,ox-core/src/update/helper_report.rs
+crates/ox-core/src/update/identity.rs,idéntico,ox-core/src/update/identity.rs
+crates/ox-core/src/update/install_helper.rs,idéntico,ox-core/src/update/install_helper.rs
+crates/ox-core/src/update/installation.rs,idéntico,ox-core/src/update/installation.rs
+crates/ox-core/src/update/instance.rs,idéntico,ox-core/src/update/instance.rs
+crates/ox-core/src/update/package.rs,idéntico,ox-core/src/update/package.rs
+crates/ox-core/src/update/passwordless.rs,idéntico,ox-core/src/update/passwordless.rs
+crates/ox-core/src/update/process.rs,idéntico,ox-core/src/update/process.rs
+crates/ox-core/src/update/release.rs,idéntico,ox-core/src/update/release.rs
+crates/ox-core/src/update/restart.rs,idéntico,ox-core/src/update/restart.rs
+crates/ox-core/src/update/server.rs,idéntico,ox-core/src/update/server.rs
+crates/ox-core/src/update/service.rs,idéntico,ox-core/src/update/service.rs
+crates/ox-core/src/update/session_bus.rs,idéntico,ox-core/src/update/session_bus.rs
+crates/ox-core/src/update/trust.rs,idéntico,ox-core/src/update/trust.rs
+crates/ox-core/src/update/updater.rs,idéntico,ox-core/src/update/updater.rs
+crates/ox-core/src/update/version.rs,idéntico,ox-core/src/update/version.rs
+crates/ox-core/src/update.rs,idéntico,ox-core/src/update.rs
+crates/ox-core/src/versions/error.rs,idéntico,ox-core/src/versions/error.rs
+crates/ox-core/src/versions/lookup.rs,idéntico,ox-core/src/versions/lookup.rs
+crates/ox-core/src/versions/paths.rs,idéntico,ox-core/src/versions/paths.rs
+crates/ox-core/src/versions/provider.rs,idéntico,ox-core/src/versions/provider.rs
+crates/ox-core/src/versions/service.rs,idéntico,ox-core/src/versions/service.rs
+crates/ox-core/src/versions/snapshot_date.rs,idéntico,ox-core/src/versions/snapshot_date.rs
+crates/ox-core/src/versions/snapshot_location.rs,idéntico,ox-core/src/versions/snapshot_location.rs
+crates/ox-core/src/versions/source.rs,idéntico,ox-core/src/versions/source.rs
+crates/ox-core/src/versions/source_file.rs,idéntico,ox-core/src/versions/source_file.rs
+crates/ox-core/src/versions.rs,idéntico,ox-core/src/versions.rs

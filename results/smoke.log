@@ -1,0 +1,33 @@
+libmutter-Message: 08:55:00.025: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 08:55:00.138: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 08:55:00.139: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 08:55:00.139: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 08:55:00.139: Obtained a high priority EGL context
+dbus-daemon[30803]: [session uid=1000 pid=30803 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=30804 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[30803]: [session uid=1000 pid=30803 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 08:55:00.158: Added virtual monitor Meta-0
+libmutter-Message: 08:55:00.159: Using Wayland display name 'zero-pair-30799'
+fusermount3: mount failed: Operation not permitted
+OK F2 · cambiar nombre
+OK Ctrl Z · deshacer
+OK Ctrl Y · rehacer
+OK Ctrl Mayús N · crear carpeta
+
+(mutter:30804): libmutter-CRITICAL **: 08:55:03.319: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK copiar y pegar UTF-8 en otra carpeta
+OK cancelar, omitir y reemplazar solo con confirmación
+OK conflicto sin sobrescribir
+OK cortar y pegar con conflicto
+OK Crear ZIP
+OK Extraer ZIP y comprobar datos
+OK Cancelar y confirmar papelera
+
+(mutter:30804): libmutter-CRITICAL **: 08:55:10.699: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+dbus-daemon[30803]: [session uid=1000 pid=30803 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.5' (uid=1000 pid=30906 comm="/usr/lib/gvfsd-trash --spawner :1.1 /org/gtk/gvfs/")
+dbus-daemon[30803]: [session uid=1000 pid=30803 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+OK Papelera · restaurar elemento por GVfs
+OK pestañas, paneles, búsqueda, vistas, maximizar y cerrar sin caída
+wl_display_dispatch: Broken pipe
+libmutter-Message: 08:55:14.972: Removed virtual monitor Meta-0
+A connection to the bus can't be made
+A connection to the bus can't be made

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="backGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E49E00"/>
+      <stop offset="100%" stop-color="#C57D00"/>
+    </linearGradient>
+    <linearGradient id="frontGrad" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FFD85B"/>
+      <stop offset="100%" stop-color="#FFC738"/>
+    </linearGradient>
+    <linearGradient id="claspBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#007FE3"/>
+      <stop offset="100%" stop-color="#0068C4"/>
+    </linearGradient>
+    <linearGradient id="claspBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3A2F96"/>
+      <stop offset="100%" stop-color="#5334B5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Back folder body with top-left tab -->
+  <path fill="url(#backGrad)" d="
+    M 29 20
+    L 84 20
+    C 92 20 98 23 103 29
+    L 112 39
+    C 115 43 119 44 124 44
+    L 227 44
+    C 235 44 242 51 242 59
+    L 242 213
+    C 242 226 232 236 219 236
+    L 37 236
+    C 24 236 14 226 14 213
+    L 14 35
+    C 14 27 21 20 29 20 Z
+  "/>
+
+  <!-- Front folder body -->
+  <path fill="url(#frontGrad)" d="
+    M 33 75
+    L 85 75
+    C 91 75 96 73 101 68
+    L 112 56
+    C 115 53 119 51 124 51
+    L 225 51
+    C 234 51 242 59 242 68
+    L 242 219
+    C 242 228 234 236 225 236
+    L 31 236
+    C 22 236 14 228 14 219
+    L 14 94
+    C 14 83 23 75 33 75 Z
+  "/>
+
+  <!-- Layered golden recess arches at bottom center -->
+  <path fill="#EEC147" d="
+    M 57 236
+    L 57 206
+    C 57 188 71 174 89 174
+    L 167 174
+    C 185 174 199 188 199 206
+    L 199 236 Z
+  "/>
+  <path fill="#E2B43C" d="
+    M 63 236
+    L 63 208
+    C 63 192 75 180 90 180
+    L 166 180
+    C 181 180 193 192 193 208
+    L 193 236 Z
+  "/>
+
+  <!-- Blue clasp -->
+  <path fill="url(#claspBlue)" d="
+    M 68 236
+    L 68 212
+    C 68 198 79 187 92 187
+    L 164 187
+    C 177 187 188 198 188 212
+    L 188 236 Z
+  "/>
+
+  <!-- Indigo accent bar inside clasp -->
+  <rect x="90" y="211" width="76" height="7" rx="2" fill="url(#claspBar)"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "GTK": {
+    "bytes": 31140712,
+    "sha256": "791ae7587b0dbde89db663f6741be6388fed6efbcc036958b3f760d54c13d01f"
+  },
+  "Zero": {
+    "bytes": 11721600,
+    "sha256": "94ac2a632fa7ebe85e9a726894b8ff87cbe6094acf9d78e77d8e095580b6e57e"
+  },
+  "Prev": {
+    "bytes": 8540792,
+    "sha256": "256dafe08ac104aed07e00e8568a79281fb97aebe10a283bbc50c093f40a6b8e"
+  },
+  "system": "7.3.9-arch1-1",
+  "gtk_ref": "92e897a802900fae1c4b4f9734b3e188c2c2fafb"
+}

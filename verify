@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+./build
+flock --close ../.bench.lock bash tools/dependencies
+flock --close ../.bench.lock cargo test --locked --offline --release
+./test
+flock --close ../.bench.lock python3 tools/protocol.py
+../zero-desktop bash -ec 'bash OpenXplorer-Zero/tools/snapshot.sh; NAME=light OPENXPLORER_THEME=light OX_SAMPLE=1 bash OpenXplorer-Zero/tools/snapshot.sh; NAME=grid OPENXPLORER_VIEW=large bash OpenXplorer-Zero/tools/snapshot.sh'
+for script in drag interop extended dialogs desktop navigation recycle; do
+    ../zero-desktop python3 "OpenXplorer-Zero/tools/$script.py" >"results/$script.log" 2>&1 || { tail -20 "results/$script.log";exit 1; }
+    grep 'OK' "results/$script.log"
+done
+../zero-desktop bash -ec 'cp OpenXplorer-Zero/target/release/openxplorer-zero "$HOME/zero"; cd "$HOME"; ZERO_SNAPSHOT="$HOME/test.ppm" ./zero --full --settings; test -s test.ppm; echo "OK ejecutable aislado con ajustes"'
+../zero-desktop bash OpenXplorer-Zero/tools/views.sh >results/views.log 2>&1

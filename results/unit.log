@@ -1,0 +1,16 @@
+   Compiling openxplorer-zero v0.1.0 (/home/randy/Projects/Blood/OpenXplorer-Zero)
+    Finished `release` profile [optimized] target(s) in 2.70s
+     Running unittests src/main.rs (target/release/build/openxplorer-zero/8e34795adab8faec/out/openxplorer_zero-8e34795adab8faec)
+
+running 8 tests
+test data::tests::select_range_toggle_and_scroll ... ok
+test data::tests::text_is_limited_and_does_not_follow_links ... ok
+test panels::tests::avoids_persisting_network_credentials ... ok
+test data::tests::names_hidden_nested_and_cycles ... ok
+test panels::tests::link_names_are_local ... ok
+test mounts::tests::mount_prompt_order_and_no_persistence ... ok
+test data::tests::thumbnails_are_bounded_and_ignore_symlinks ... ok
+test data::tests::local_video_poster_is_bounded ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

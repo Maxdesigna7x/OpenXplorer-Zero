@@ -1,0 +1,421 @@
+ox-core v2.0.33 (/home/randy/Projects/Blood/OpenXplorer-Zero/reference/native/crates/ox-core)
+blake3 v1.8.9
+arrayvec v0.7.9
+cfg-if v1.0.5
+constant_time_eq v0.6.2
+rustversion v1.0.23 (proc-macro)
+cpufeatures v0.3.1
+cc v1.16.0
+find-msvc-tools v0.1.18
+shlex v2.0.1
+bzip2 v0.6.1
+libbz2-rs-sys v0.2.5
+crc32fast v1.5.5
+cfg-if v1.0.5
+flate2 v1.1.11
+crc32fast v1.5.5 (*)
+miniz_oxide v0.9.1
+adler2 v2.0.1
+simd-adler32 v0.3.10
+futures-channel v0.3.34
+futures-core v0.3.34
+futures-util v0.3.34
+futures-core v0.3.34
+futures-io v0.3.34
+futures-macro v0.3.34 (proc-macro)
+proc-macro2 v1.0.107
+unicode-ident v1.0.26
+quote v1.0.47
+proc-macro2 v1.0.107 (*)
+syn v3.0.6
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+unicode-ident v1.0.26
+futures-task v0.3.34
+memchr v2.8.3
+pin-project-lite v0.2.17
+slab v0.4.12
+gio v0.22.10
+futures-channel v0.3.34 (*)
+futures-core v0.3.34
+futures-io v0.3.34
+futures-util v0.3.34 (*)
+gio-sys v0.22.9
+glib-sys v0.22.9
+libc v0.2.189
+system-deps v9.0.0
+cfg-expr v0.20.9
+smallvec v1.16.7
+target-lexicon v0.13.5
+heck v0.5.0
+pkg-config v0.3.34
+toml v1.1.6+spec-1.1.0
+serde_spanned v1.1.1
+toml_datetime v1.1.1+spec-1.1.0
+toml_parser v1.1.3+spec-1.1.0
+winnow v1.0.4
+winnow v1.0.4
+version-compare v0.2.1
+gobject-sys v0.22.9
+glib-sys v0.22.9 (*)
+libc v0.2.189
+system-deps v9.0.0 (*)
+libc v0.2.189
+system-deps v9.0.0 (*)
+glib v0.22.10
+bitflags v2.13.2
+futures-channel v0.3.34 (*)
+futures-core v0.3.34
+futures-executor v0.3.34
+futures-core v0.3.34
+futures-task v0.3.34
+futures-util v0.3.34 (*)
+futures-task v0.3.34
+futures-util v0.3.34 (*)
+gio-sys v0.22.9 (*)
+glib-macros v0.22.9 (proc-macro)
+heck v0.5.0
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+glib-sys v0.22.9 (*)
+gobject-sys v0.22.9 (*)
+libc v0.2.189
+memchr v2.8.3
+smallvec v1.16.7
+libc v0.2.189
+pin-project-lite v0.2.17
+smallvec v1.16.7
+glib v0.22.10 (*)
+libc v0.2.189
+lzma-rust2 v0.25.0
+sha2 v0.11.0
+cfg-if v1.0.5
+cpufeatures v0.3.1
+digest v0.11.3
+block-buffer v0.12.1
+hybrid-array v0.4.15
+typenum v1.20.1
+const-oid v0.10.2
+crypto-common v0.2.2
+hybrid-array v0.4.15 (*)
+natord v1.0.9
+oo7 v0.6.0
+aes v0.8.4
+cfg-if v1.0.5
+cipher v0.4.4
+crypto-common v0.1.7
+generic-array v0.14.7
+typenum v1.20.1
+version_check v0.9.5
+typenum v1.20.1
+inout v0.1.4
+block-padding v0.3.3
+generic-array v0.14.7 (*)
+generic-array v0.14.7 (*)
+zeroize v1.9.0
+zeroize_derive v1.5.0 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+unicode-ident v1.0.26
+cpufeatures v0.2.17
+zeroize v1.9.0 (*)
+ashpd v0.13.13
+enumflags2 v0.7.12
+enumflags2_derive v0.7.12 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+serde v1.0.229
+serde_core v1.0.229
+serde_derive v1.0.229 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+futures-util v0.3.34 (*)
+getrandom v0.4.3
+cfg-if v1.0.5
+libc v0.2.189
+serde v1.0.229 (*)
+zbus v5.19.0
+async-broadcast v0.7.2
+event-listener v5.4.2
+parking v2.2.1
+pin-project-lite v0.2.17
+event-listener-strategy v0.5.4
+event-listener v5.4.2 (*)
+pin-project-lite v0.2.17
+futures-core v0.3.34
+pin-project-lite v0.2.17
+async-executor v1.14.0
+async-task v4.7.1
+concurrent-queue v2.5.0
+crossbeam-utils v0.8.23
+fastrand v2.5.0
+futures-lite v2.6.1
+fastrand v2.5.0
+futures-core v0.3.34
+futures-io v0.3.34
+parking v2.2.1
+pin-project-lite v0.2.17
+pin-project-lite v0.2.17
+slab v0.4.12
+async-io v2.6.0
+cfg-if v1.0.5
+concurrent-queue v2.5.0 (*)
+futures-io v0.3.34
+futures-lite v2.6.1 (*)
+parking v2.2.1
+polling v3.11.0
+cfg-if v1.0.5
+rustix v1.1.6
+bitflags v2.13.2
+linux-raw-sys v0.12.1
+rustix v1.1.6 (*)
+slab v0.4.12
+autocfg v1.5.1
+async-lock v3.4.2
+event-listener v5.4.2 (*)
+event-listener-strategy v0.5.4 (*)
+pin-project-lite v0.2.17
+async-process v2.5.0
+async-channel v2.5.0
+concurrent-queue v2.5.0 (*)
+event-listener-strategy v0.5.4 (*)
+futures-core v0.3.34
+pin-project-lite v0.2.17
+async-io v2.6.0 (*)
+async-lock v3.4.2 (*)
+async-signal v0.2.14
+async-io v2.6.0 (*)
+cfg-if v1.0.5
+futures-core v0.3.34
+futures-io v0.3.34
+rustix v1.1.6 (*)
+signal-hook-registry v1.4.8
+errno v0.3.14
+libc v0.2.189
+libc v0.2.189
+async-task v4.7.1
+cfg-if v1.0.5
+event-listener v5.4.2 (*)
+futures-lite v2.6.1 (*)
+rustix v1.1.6 (*)
+async-recursion v1.1.1 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+async-task v4.7.1
+async-trait v0.1.92 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+blocking v1.7.0
+async-channel v2.5.0 (*)
+async-task v4.7.1
+futures-io v0.3.34
+futures-lite v2.6.1 (*)
+piper v0.2.5
+atomic-waker v1.1.2
+fastrand v2.5.0
+futures-io v0.3.34
+enumflags2 v0.7.12 (*)
+event-listener v5.4.2 (*)
+futures-core v0.3.34
+futures-lite v2.6.1 (*)
+hex v0.4.3
+libc v0.2.189
+ordered-stream v0.2.0
+futures-core v0.3.34
+pin-project-lite v0.2.17
+rustix v1.1.6 (*)
+serde v1.0.229 (*)
+serde_repr v0.1.21 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+tracing v0.1.44
+pin-project-lite v0.2.17
+tracing-attributes v0.1.31 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+tracing-core v0.1.36
+once_cell v1.21.4
+uuid v1.26.1
+serde_core v1.0.229
+winnow v1.0.4
+zbus_macros v5.19.0 (proc-macro)
+proc-macro-crate v3.5.0
+toml_edit v0.25.15+spec-1.1.0
+indexmap v2.14.2
+equivalent v1.0.2
+hashbrown v0.17.1
+toml_datetime v1.1.1+spec-1.1.0
+toml_parser v1.1.3+spec-1.1.0 (*)
+winnow v1.0.4
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+zbus_names v4.3.4
+serde v1.0.229
+serde_core v1.0.229
+serde_derive v1.0.229 (proc-macro) (*)
+winnow v1.0.4
+zvariant v5.15.0
+endi v1.1.1
+enumflags2 v0.7.12 (*)
+serde v1.0.229 (*)
+winnow v1.0.4
+zcheapstr v1.1.0
+serde v1.0.229 (*)
+zvariant_derive v5.15.0 (proc-macro)
+proc-macro-crate v3.5.0 (*)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+zvariant_utils v4.2.0
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+serde v1.0.229 (*)
+syn v3.0.6 (*)
+winnow v1.0.4
+zvariant_utils v4.2.0 (*)
+zvariant v5.15.0 (*)
+zvariant_utils v4.2.0 (*)
+zbus_names v4.3.4 (*)
+zvariant v5.15.0
+endi v1.1.1
+enumflags2 v0.7.12 (*)
+serde v1.0.229 (*)
+serde_bytes v0.11.19
+serde_core v1.0.229
+winnow v1.0.4
+zcheapstr v1.1.0 (*)
+zvariant_derive v5.15.0 (proc-macro) (*)
+zvariant_utils v4.2.0 (*)
+async-fs v2.2.0
+async-lock v3.4.2 (*)
+blocking v1.7.0 (*)
+futures-lite v2.6.1 (*)
+async-io v2.6.0 (*)
+async-lock v3.4.2 (*)
+blocking v1.7.0 (*)
+cbc v0.1.2
+cipher v0.4.4 (*)
+cipher v0.4.4 (*)
+digest v0.10.7
+block-buffer v0.10.4
+generic-array v0.14.7 (*)
+crypto-common v0.1.7 (*)
+subtle v2.6.1
+endi v1.1.1
+futures-lite v2.6.1 (*)
+futures-util v0.3.34 (*)
+getrandom v0.4.3 (*)
+hkdf v0.12.4
+hmac v0.12.1
+digest v0.10.7 (*)
+hmac v0.12.1 (*)
+md-5 v0.10.6
+cfg-if v1.0.5
+digest v0.10.7 (*)
+num v0.4.3
+num-bigint v0.4.8
+num-integer v0.1.47
+num-traits v0.2.19
+autocfg v1.5.1
+num-traits v0.2.19 (*)
+num-complex v0.4.6
+num-traits v0.2.19 (*)
+num-integer v0.1.47 (*)
+num-iter v0.1.46
+num-integer v0.1.47 (*)
+num-traits v0.2.19 (*)
+num-rational v0.4.2
+num-bigint v0.4.8 (*)
+num-integer v0.1.47 (*)
+num-traits v0.2.19 (*)
+num-traits v0.2.19 (*)
+num-bigint-dig v0.9.1
+libm v0.2.16
+num-integer v0.1.47 (*)
+num-iter v0.1.46 (*)
+num-traits v0.2.19 (*)
+once_cell v1.21.4
+rand v0.9.5
+rand_core v0.9.5
+serde v1.0.229 (*)
+smallvec v1.16.7
+zeroize v1.9.0 (*)
+pbkdf2 v0.12.2
+digest v0.10.7 (*)
+hmac v0.12.1 (*)
+serde v1.0.229 (*)
+serde_bytes v0.11.19 (*)
+sha2 v0.10.9
+cfg-if v1.0.5
+cpufeatures v0.2.17
+digest v0.10.7 (*)
+subtle v2.6.1
+zbus v5.19.0 (*)
+zbus_macros v5.19.0 (proc-macro) (*)
+zeroize v1.9.0 (*)
+zvariant v5.15.0 (*)
+percent-encoding v2.3.2
+rusqlite v0.42.0
+bitflags v2.13.2
+fallible-iterator v0.3.0
+fallible-streaming-iterator v0.1.9
+libsqlite3-sys v0.40.0
+pkg-config v0.3.34
+vcpkg v0.2.15
+smallvec v1.16.7
+rustix v1.1.6 (*)
+ruzstd v0.9.1
+serde v1.0.229 (*)
+serde_json v1.0.157
+itoa v1.0.18
+memchr v2.8.3
+serde_core v1.0.229
+zmij v1.0.23
+sevenz-rust2 v0.28.0
+bzip2 v0.6.1 (*)
+crc32fast v1.5.5 (*)
+lzma-rust2 v0.26.1
+soup3 v0.9.0
+futures-channel v0.3.34 (*)
+gio v0.22.10 (*)
+glib v0.22.10 (*)
+libc v0.2.189
+soup3-sys v0.9.0
+gio-sys v0.22.9 (*)
+glib-sys v0.22.9 (*)
+gobject-sys v0.22.9 (*)
+libc v0.2.189
+system-deps v7.0.8
+cfg-expr v0.20.9 (*)
+heck v0.5.0
+pkg-config v0.3.34
+toml v1.1.6+spec-1.1.0 (*)
+version-compare v0.2.1
+tar v0.4.46
+filetime v0.2.30
+cfg-if v1.0.5
+libc v0.2.189
+libc v0.2.189
+tempfile v3.27.0
+fastrand v2.5.0
+getrandom v0.4.3 (*)
+once_cell v1.21.4
+rustix v1.1.6 (*)
+thiserror v2.0.21
+thiserror-impl v2.0.21 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+xattr v1.7.0
+rustix v1.1.6 (*)

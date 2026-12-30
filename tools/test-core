@@ -1,0 +1,13 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+if [[ ${1:-} != --inside ]];then exec flock --close ../.bench.lock bash tools/test-core --inside;fi
+temp=$(mktemp -d)
+trap 'rm -rf -- "$temp"' EXIT
+git -C ../../OpenXplorer archive v2.0.0 desktop | tar -x -C "$temp"
+export CARGO_HOME="${CARGO_HOME:-$HOME/.cargo}" RUSTUP_HOME="${RUSTUP_HOME:-$HOME/.rustup}"
+export HOME="$temp/home" TMPDIR="$temp" XDG_CONFIG_HOME="$temp/config" XDG_DATA_HOME="$temp/data" XDG_CACHE_HOME="$temp/cache" XDG_STATE_HOME="$temp/state" XDG_RUNTIME_DIR="$temp/runtime"
+mkdir -m700 "$temp"/{home,config,data,cache,state,runtime}
+unset DISPLAY WAYLAND_DISPLAY WAYLAND_SOCKET DBUS_SESSION_BUS_ADDRESS DBUS_SESSION_BUS_PID SESSION_MANAGER GTK_USE_PORTAL PLASMA_INTEGRATION_USE_PORTAL
+export OX_PYTHON_APP="$temp/desktop" OX_NO_UPDATE_CHECK=1 GSETTINGS_BACKEND=memory GVFS_DISABLE_FUSE=1 GVFS_REMOTE_VOLUME_MONITOR_IGNORE=1 G_DEBUG=fatal-criticals OX_REQUIRE_TRUSTED_HOME=1 PYTHONDONTWRITEBYTECODE=1
+dbus-run-session -- env OX_ISOLATED_SESSION=1 cargo test --offline --locked --lib --release --target-dir "$PWD/target" --manifest-path reference/native/Cargo.toml -- --test-threads=1

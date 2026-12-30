@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+./compare >results/compare.log 2>&1
+./scroll >results/scroll.log 2>&1
+../zero-desktop python3 OpenXplorer-Zero/tools/together.py >results/combined.log 2>&1
+python3 tools/report.py

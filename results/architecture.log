@@ -1,0 +1,6 @@
+Revisión original 92e897a802900fae1c4b4f9734b3e188c2c2fafb
+Traslados verificados en browser 12 (estrictos rustfmt: 5, adaptados con docs: 7)
+Módulos originales Counter({'GTK con llamadas a ox-core': 402, 'idéntico': 378, 'GTK directo': 151, 'revisar sin GTK directo con ox-core': 41, 'revisar sin GTK directo': 20, 'trasladado a browser': 12, 'política D-Bus local': 1, 'exportación browser': 1})
+Módulos añadidos en browser 27
+Inventario original 760 Counter({'done': 663, 'todo': 41, 'n-a': 28, 'partial': 28})
+IDs con mención parity explícita 663

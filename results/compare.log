@@ -1,0 +1,124 @@
+libmutter-Message: 13:02:48.377: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 13:02:48.531: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 13:02:48.531: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 13:02:48.531: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 13:02:48.532: Obtained a high priority EGL context
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=261394 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 13:02:48.551: Added virtual monitor Meta-0
+libmutter-Message: 13:02:48.552: Using Wayland display name 'zero-pair-261389'
+[100, 'Prev', 0, 3.696, 3.696, 7.5888671875, 15.28515625, 38.948]
+[100, 'Zero', 0, 2.981, 2.981, 8.5556640625, 16.25, 40.212]
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.2' (uid=1000 pid=261422 comm="../OpenXplorer-Zero-anterior/openxplorer-native")
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.3' (uid=1000 pid=261427 comm="/usr/lib/xdg-desktop-portal")
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.freedesktop.portal.Documents' requested by ':1.3' (uid=1000 pid=261427 comm="/usr/lib/xdg-desktop-portal")
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.freedesktop.portal.Documents'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.freedesktop.impl.portal.desktop.gnome' requested by ':1.3' (uid=1000 pid=261427 comm="/usr/lib/xdg-desktop-portal")
+GLib-GIO-Message: 13:02:48.929: Adding GResources overlay '/org/gnome/shell/theme=/run/user/1000/gris-shell'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.gnome.Settings.GlobalShortcutsProvider' requested by ':1.6' (uid=1000 pid=261450 comm="/usr/lib/xdg-desktop-portal-gnome")
+GLib-GIO-Message: 13:02:48.985: Adding GResources overlay '/org/gnome/shell/theme=/run/user/1000/gris-shell'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.gnome.Settings.GlobalShortcutsProvider'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.freedesktop.impl.portal.desktop.gnome'
+
+(/usr/lib/xdg-desktop-portal:261427): xdg-desktop-portal-WARNING **: 13:02:49.029: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+
+(/usr/lib/xdg-desktop-portal:261427): xdg-desktop-portal-WARNING **: 13:02:49.029: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+
+(/usr/lib/xdg-desktop-portal:261427): xdg-desktop-portal-WARNING **: 13:02:49.029: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.3' (uid=1000 pid=261427 comm="/usr/lib/xdg-desktop-portal")
+GLib-GIO-Message: 13:02:49.049: Adding GResources overlay '/org/gnome/shell/theme=/run/user/1000/gris-shell'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/lib/xdg-desktop-portal:261427): xdg-desktop-portal-WARNING **: 13:02:49.067: Failed to connect to PipeWire: Couldn't connect to PipeWire
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Activating service name='org.freedesktop.secrets' requested by ':1.3' (uid=1000 pid=261427 comm="/usr/lib/xdg-desktop-portal")
+** Message: 13:02:49.071: couldn't access control socket: /tmp/tmp.E9dixNUCup/keyring/control: No existe el fichero o el directorio
+discover_other_daemon: 0dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.freedesktop.secrets'
+dbus-daemon[261393]: [session uid=1000 pid=261393 pidfd=4] Successfully activated service 'org.freedesktop.portal.Desktop'
+[100, 'GTK', 0, 342.347, 433.909, 46.376953125, 88.68359375, 48.704]
+[100, 'GTK', 1, 149.777, 232.402, 45.6669921875, 87.67578125, 46.312]
+[100, 'Zero', 1, 3.168, 3.168, 8.9755859375, 16.6484375, 40.451]
+[100, 'Prev', 1, 2.686, 2.686, 7.546875, 15.1640625, 50.98]
+[100, 'Prev', 2, 2.667, 2.667, 7.591796875, 15.39453125, 50.908]
+[100, 'Zero', 2, 3.025, 3.025, 8.873046875, 16.6953125, 39.99]
+[100, 'GTK', 2, 152.745, 234.747, 46.4453125, 88.71875, 45.897]
+[100, 'Zero', 3, 2.735, 2.735, 9.1337890625, 16.90625, 40.265]
+[100, 'Prev', 3, 3.205, 3.205, 7.5400390625, 15.2734375, 39.004]
+[100, 'GTK', 3, 161.672, 228.512, 45.5869140625, 87.70703125, 39.98]
+[100, 'GTK', 4, 154.224, 236.727, 45.8134765625, 87.96875, 42.816]
+[100, 'Prev', 4, 2.819, 2.819, 7.38671875, 15.09375, 50.858]
+[100, 'Zero', 4, 2.903, 2.903, 8.96875, 16.71875, 40.093]
+[100, 'Prev', 5, 2.793, 2.793, 7.6064453125, 15.3671875, 50.998]
+[100, 'GTK', 5, 152.758, 227.131, 45.7333984375, 88.0078125, 39.703]
+[100, 'Zero', 5, 2.995, 2.995, 8.87109375, 16.55859375, 40.506]
+[100, 'Zero', 6, 2.83, 2.83, 9.1376953125, 16.86328125, 40.176]
+[100, 'GTK', 6, 155.271, 264.02, 45.1171875, 87.3984375, 50.675]
+[100, 'Prev', 6, 2.811, 2.811, 7.60546875, 15.22265625, 51.027]
+[1000, 'Prev', 0, 3.189, 14.541, 7.61328125, 15.36328125, 50.918]
+[1000, 'Zero', 0, 3.045, 15.867, 8.9541015625, 16.703125, 39.525]
+[1000, 'GTK', 0, 150.173, 283.613, 55.3984375, 97.37890625, 50.012]
+[1000, 'GTK', 1, 153.503, 317.931, 55.4853515625, 97.578125, 44.241]
+[1000, 'Zero', 1, 3.196, 8.061, 9.2275390625, 16.984375, 39.978]
+[1000, 'Prev', 1, 2.913, 13.996, 7.517578125, 15.3359375, 50.592]
+[1000, 'Prev', 2, 2.753, 16.454, 7.6064453125, 15.3203125, 50.462]
+[1000, 'Zero', 2, 2.825, 16.132, 9.232421875, 17.03125, 39.102]
+[1000, 'GTK', 2, 154.96, 273.473, 55.185546875, 97.22265625, 46.251]
+[1000, 'Zero', 3, 2.836, 15.628, 9.375, 17.0234375, 39.307]
+[1000, 'Prev', 3, 2.833, 15.234, 7.6328125, 15.3515625, 50.379]
+[1000, 'GTK', 3, 185.874, 322.984, 55.1748046875, 97.1875, 47.285]
+[1000, 'GTK', 4, 166.193, 309.128, 56.7314453125, 98.8359375, 39.233]
+[1000, 'Prev', 4, 2.79, 10.698, 7.6767578125, 15.45703125, 50.455]
+[1000, 'Zero', 4, 2.833, 16.517, 9.388671875, 17.12890625, 39.224]
+[1000, 'Prev', 5, 2.99, 15.415, 7.6611328125, 15.4375, 50.401]
+[1000, 'GTK', 5, 150.735, 269.304, 55.33203125, 97.76171875, 48.737]
+[1000, 'Zero', 5, 2.779, 7.135, 9.4384765625, 17.21875, 39.114]
+[1000, 'Zero', 6, 2.95, 15.496, 9.369140625, 17.1484375, 39.321]
+[1000, 'GTK', 6, 156.617, 284.994, 55.2578125, 97.7109375, 38.612]
+[1000, 'Prev', 6, 3.037, 15.979, 7.5126953125, 15.234375, 50.581]
+[10000, 'Prev', 0, 3.816, 26.474, 8.662109375, 16.41015625, 51.049]
+[10000, 'Zero', 0, 3.245, 15.775, 9.314453125, 17.1015625, 39.692]
+[10000, 'GTK', 0, 154.953, 321.035, 74.4619140625, 116.6796875, 51.65]
+[10000, 'GTK', 1, 177.529, 354.386, 74.1806640625, 116.50390625, 41.484]
+[10000, 'Zero', 1, 2.823, 24.162, 10.0556640625, 17.8203125, 39.204]
+[10000, 'Prev', 1, 2.964, 15.613, 8.6826171875, 16.50390625, 50.863]
+[10000, 'Prev', 2, 2.96, 15.821, 8.5595703125, 16.296875, 50.272]
+[10000, 'Zero', 2, 2.771, 16.714, 9.91796875, 17.71875, 39.276]
+[10000, 'GTK', 2, 163.712, 322.62, 68.5322265625, 110.62890625, 48.769]
+[10000, 'Zero', 3, 2.893, 14.528, 9.6484375, 17.48046875, 39.252]
+[10000, 'Prev', 3, 2.861, 15.328, 8.681640625, 16.45703125, 50.401]
+[10000, 'GTK', 3, 162.197, 333.821, 75.2373046875, 117.70703125, 49.732]
+[10000, 'GTK', 4, 150.59, 355.899, 74.912109375, 116.91015625, 46.485]
+[10000, 'Prev', 4, 2.953, 27.602, 8.6884765625, 16.40625, 50.353]
+[10000, 'Zero', 4, 2.975, 16.595, 9.8427734375, 17.62890625, 39.646]
+[10000, 'Prev', 5, 2.727, 14.54, 8.4775390625, 16.18359375, 50.414]
+[10000, 'GTK', 5, 156.515, 327.841, 73.826171875, 115.98046875, 41.762]
+[10000, 'Zero', 5, 3.029, 24.644, 10.001953125, 17.69921875, 39.135]
+[10000, 'Zero', 6, 3.843, 15.55, 9.818359375, 17.59765625, 39.185]
+[10000, 'GTK', 6, 159.751, 316.905, 71.35546875, 113.39453125, 46.659]
+[10000, 'Prev', 6, 2.85, 28.059, 8.712890625, 16.42578125, 50.686]
+[100000, 'Prev', 0, 2.894, 117.285, 20.01171875, 27.71875, 50.705]
+[100000, 'Zero', 0, 2.99, 110.17, 17.9501953125, 25.7109375, 39.432]
+[100000, 'GTK', 0, 153.351, 647.418, 228.8037109375, 270.859375, 39.618]
+[100000, 'GTK', 1, 151.314, 624.014, 230.1044921875, 272.14453125, 43.999]
+[100000, 'Zero', 1, 2.944, 102.124, 17.5166015625, 25.30078125, 39.57]
+[100000, 'Prev', 1, 2.847, 104.703, 19.517578125, 27.32421875, 50.614]
+[100000, 'Prev', 2, 2.809, 107.98, 19.314453125, 27.13671875, 50.367]
+[100000, 'Zero', 2, 2.827, 104.553, 16.9814453125, 24.75390625, 39.397]
+[100000, 'GTK', 2, 166.502, 772.373, 227.3955078125, 269.56640625, 51.096]
+[100000, 'Zero', 3, 3.022, 103.334, 18.02734375, 25.640625, 39.449]
+[100000, 'Prev', 3, 2.908, 105.52, 18.7158203125, 26.44140625, 50.587]
+[100000, 'GTK', 3, 152.486, 620.477, 225.2578125, 267.19140625, 40.116]
+[100000, 'GTK', 4, 157.751, 658.903, 226.365234375, 268.64453125, 46.492]
+[100000, 'Prev', 4, 2.743, 104.088, 18.66796875, 26.375, 50.859]
+[100000, 'Zero', 4, 2.75, 101.65, 16.8994140625, 24.6796875, 39.317]
+[100000, 'Prev', 5, 2.872, 102.048, 20.033203125, 27.78515625, 38.803]
+[100000, 'GTK', 5, 152.903, 612.209, 228.4833984375, 270.62109375, 41.128]
+[100000, 'Zero', 5, 2.872, 103.588, 16.6064453125, 24.3828125, 39.36]
+[100000, 'Zero', 6, 2.889, 103.08, 16.70703125, 24.45703125, 39.39]
+[100000, 'GTK', 6, 151.501, 685.259, 225.8466796875, 268.046875, 39.185]
+[100000, 'Prev', 6, 2.751, 108.751, 19.482421875, 27.29296875, 50.765]
+Gdk-Message: 13:03:12.281: Lost connection to Wayland compositor.
+Gdk-Message: 13:03:12.281: Lost connection to Wayland compositor.
+Gdk-Message: 13:03:12.281: Error reading events from display: Tubería rota
+libmutter-Message: 13:03:12.292: Removed virtual monitor Meta-0
+A connection to the bus can't be made

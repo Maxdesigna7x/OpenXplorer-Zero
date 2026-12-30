@@ -1,0 +1,224 @@
+warning: function `draw_group_header` is never used
+   --> src/settings_views.rs:151:8
+    |
+151 | pub fn draw_group_header(c: &mut Canvas<'_>, r: Rect, title: &str, fg: ...
+    |        ^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: struct `SettingsGroup` is never constructed
+   --> src/settings_views.rs:157:12
+    |
+157 | pub struct SettingsGroup {
+    |            ^^^^^^^^^^^^^
+
+warning: struct `CategoryParity` is never constructed
+   --> src/settings_views.rs:164:12
+    |
+164 | pub struct CategoryParity {
+    |            ^^^^^^^^^^^^^^
+
+warning: function `original_parity_audit` is never used
+   --> src/settings_views.rs:173:8
+    |
+173 | pub fn original_parity_audit() -> Vec<CategoryParity> {
+    |        ^^^^^^^^^^^^^^^^^^^^^
+
+warning: `openxplorer-zero` (bin "openxplorer-zero") generated 4 warnings
+    Finished `release` profile [optimized] target(s) in 0.07s
+OK dependencias de compilación y enlazado sin GTK
+OK ox-core sin dependencias de interfaz o Wayland
+   Compiling openxplorer-zero v0.1.0 (/home/randy/Projects/Blood/OpenXplorer-Zero)
+warning: function `draw_group_header` is never used
+   --> src/settings_views.rs:151:8
+    |
+151 | pub fn draw_group_header(c: &mut Canvas<'_>, r: Rect, title: &str, fg: ...
+    |        ^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `openxplorer-zero` (bin "openxplorer-zero" test) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 3.11s
+     Running unittests src/main.rs (target/release/build/openxplorer-zero/d1b747a6e1b32dcf/out/openxplorer_zero-d1b747a6e1b32dcf)
+
+running 14 tests
+test context_menu::tests::empty_menu_matches_windows_11_background_order ... ok
+test context_menu::tests::item_archive_menu_offers_extract_and_open_with ... ok
+test context_menu::tests::sidebar_folder_and_drive_menus_carry_path_payload ... ok
+test context_menu::tests::item_folder_menu_includes_pin_apps_terminal_and_more ... ok
+test panels::tests::avoids_persisting_network_credentials ... ok
+test data::tests::text_is_limited_and_does_not_follow_links ... ok
+test data::tests::select_range_toggle_and_scroll ... ok
+test data::tests::names_hidden_nested_and_cycles ... ok
+test panels::tests::link_names_are_local ... ok
+test settings_views::tests::parity_audit_covers_all_eight_categories ... ok
+test settings_views::tests::slider_value_maps_and_clamps_continuously ... ok
+test settings_views::tests::slider_layout_keeps_hit_target_and_reset_in_card ... ok
+test data::tests::thumbnails_are_bounded_and_ignore_symlinks ... ok
+test data::tests::local_video_poster_is_bounded ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+libmutter-Message: 11:48:11.088: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 11:48:11.210: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 11:48:11.211: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 11:48:11.211: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 11:48:11.212: Obtained a high priority EGL context
+dbus-daemon[210448]: [session uid=1000 pid=210448 pidfd=4] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=210449 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[210448]: [session uid=1000 pid=210448 pidfd=4] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 11:48:11.232: Added virtual monitor Meta-0
+libmutter-Message: 11:48:11.233: Using Wayland display name 'zero-pair-210444'
+OK F2 · cambiar nombre
+OK Ctrl Z · deshacer
+OK Ctrl Y · rehacer
+OK Ctrl Mayús N · crear carpeta
+
+(mutter:210449): libmutter-CRITICAL **: 11:48:14.351: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK copiar y pegar UTF-8 en otra carpeta
+OK cancelar, omitir y reemplazar solo con confirmación
+OK conflicto sin sobrescribir
+OK cortar y pegar con conflicto
+OK Crear ZIP
+OK Extraer ZIP y comprobar datos
+OK Cancelar y confirmar papelera
+
+(mutter:210449): libmutter-CRITICAL **: 11:48:21.594: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+dbus-daemon[210448]: [session uid=1000 pid=210448 pidfd=4] Activating service name='org.gtk.vfs.Metadata' requested by ':1.5' (uid=1000 pid=210532 comm="/usr/lib/gvfsd-trash --spawner :1.1 /org/gtk/gvfs/")
+dbus-daemon[210448]: [session uid=1000 pid=210448 pidfd=4] Successfully activated service 'org.gtk.vfs.Metadata'
+Error calling org.gtk.vfs.MonitorClient.Changed(): No such interface “org.gtk.vfs.MonitorClient” on object at path /org/gtk/vfs/client/filemonitor/2 (g-dbus-error-quark, 19)
+OK Papelera · restaurar elemento por GVfs
+OK pestañas, paneles, búsqueda, vistas, maximizar y cerrar sin caída
+wl_display_dispatch: Broken pipe
+libmutter-Message: 11:48:25.820: Removed virtual monitor Meta-0
+A connection to the bus can't be made
+A connection to the bus can't be made
+OK composición IME y nombre UTF-8 en disco
+OK · 20 tamaños y escalas, mensajes parciales, 40 respuestas y cierre normal
+OK · 20 tamaños y escalas, mensajes parciales, 40 respuestas y desconexión detectada
+libmutter-Message: 11:48:26.740: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 11:48:26.857: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 11:48:26.858: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 11:48:26.858: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 11:48:26.858: Obtained a high priority EGL context
+dbus-daemon[210587]: [session uid=1000 pid=210587 pidfd=4] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=210588 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[210587]: [session uid=1000 pid=210587 pidfd=4] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 11:48:26.877: Added virtual monitor Meta-0
+libmutter-Message: 11:48:26.878: Using Wayland display name 'zero-pair-210583'
+libmutter-Message: 11:48:28.884: Removed virtual monitor Meta-0
+A connection to the bus can't be made
+OK DnD Wayland · cancelar y copiar entre paneles
+OK DnD Wayland · copiar entre procesos
+OK tabs=2 panes=1 rows=2 selected=1
+OK tabs=2 panes=1 rows=1 selected=1
+OK tabs=2 panes=1 rows=2 selected=1
+OK selección de dos archivos en carpetas diferentes y regreso a la primera pestaña
+OK tabs=1 panes=2 rows=2 selected=1
+OK tree=true
+OK tabs=2 panes=2 rows=2 selected=1
+OK tabs=1 panes=2
+OK tabs=2 panes=2 rows=2 selected=1
+OK Sesión guardada
+OK tabs=2 panes=2 rows=2 selected=1 tree=true
+OK selected=2
+OK selected=0
+OK selected=1
+OK 2 entradas indexadas
+OK Índice · alp", 1
+OK rows=1
+OK Búsqueda guardada
+OK rows=2 selected=1
+OK beta.zip / ", 1
+OK beta.zip / nested
+OK Sesión guardada
+OK beta.zip / ", 1
+OK beta.zip / nested
+OK beta.zip / ", 1
+OK locations=None
+OK beta.zip / nested
+OK tabs=2
+OK beta.zip / nested
+OK rows=2 selected=1
+OK rows=1
+OK rows=0
+OK La ubicación ya no está disponible
+OK rows=1
+OK rows=1
+OK Índice · live", 1
+OK panel=Buscar e indexar items=7
+OK panel=¿Quitar la carpeta del índice?
+OK panel=Buscar e indexar items=5
+OK retirar del índice sin modificar la carpeta
+OK 2 entradas indexadas
+OK tabs=2 panes=1 rows=4 selected=1
+OK rows=4 selected=4
+OK rows=3 selected=1
+OK panel=Ya existen elementos
+OK panel=Comparar archivos · 1 de 3
+OK panel=Comparar archivos · 2 de 3
+OK panel=Ya existen elementos
+OK panel=Comparar archivos · 1 de 3
+OK panel=Confirmar transferencia
+OK decisiones individuales, cancelación sin escrituras y confirmación de reemplazo
+OK properties
+OK settings
+OK open-with
+OK previous-versions
+OK folder-options
+OK map-network-location
+OK keyboard-shortcuts
+OK share
+OK search-settings
+OK add-network-location
+OK context-menu
+OK choose-details
+OK about
+OK manage-service-actions
+OK compress-to
+OK extract-all
+OK permissions
+OK checksums
+OK teclado
+OK new-link
+OK permissions
+OK compress-to
+OK extract-all
+OK share
+OK preview-pane
+OK sources
+OK restaurar una copia sin sustituir la versión actual
+OK previous-versions
+OK ShowItems · dos carpetas y restauración de selección
+OK ShowFolders y ShowItemProperties
+OK selector Abrir
+OK selector Guardar sin escribir
+OK opciones de casilla y lista del portal
+OK selector de carpeta
+OK confirmar sobrescritura sin modificar el original
+OK destinos múltiples sin crear archivos
+OK cancelar el selector
+OK engranaje, Ctrl+, y ocho categorías en una pestaña única
+OK tema, búsqueda y regreso conservando selección
+OK Aplicar conserva los ajustes que otra ventana guardó durante la edición
+OK Opciones de carpeta, General, Vista, Buscar, descartar, aceptar y buscar contenido
+OK Acceso rápido, selección de elementos visibles y apertura de Documentos
+OK capacidad y propiedades de la unidad
+OK Este equipo integrado, grupos, unidad, atrás y adelante
+OK Red, ubicaciones guardadas, menú, Atrás y Adelante sin conexión
+OK doble clic, clic central en segundo plano y división de paneles
+OK Inicio opcional, plegado, Favoritos, propiedades, F5 y Alt+Inicio
+OK historial de Papelera con Atrás y Adelante
+OK filtrar y recuperar la vista de la papelera
+OK cambiar de pestaña y cancelar borrado en la papelera
+OK borrar un archivo de prueba y restaurar el otro en el panel
+libmutter-Message: 11:49:20.547: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 11:49:20.621: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 11:49:20.622: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 11:49:20.622: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 11:49:20.622: Obtained a high priority EGL context
+dbus-daemon[211508]: [session uid=1000 pid=211508 pidfd=4] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=211509 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[211508]: [session uid=1000 pid=211508 pidfd=4] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 11:49:20.642: Added virtual monitor Meta-0
+libmutter-Message: 11:49:20.643: Using Wayland display name 'zero-pair-211504'
+OK ejecutable aislado con ajustes
+libmutter-Message: 11:49:21.267: Removed virtual monitor Meta-0
+A connection to the bus can't be made

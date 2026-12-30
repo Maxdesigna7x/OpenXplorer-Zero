@@ -1,0 +1,68 @@
+libmutter-Message: 12:40:08.033: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 12:40:08.106: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 12:40:08.107: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 12:40:08.107: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 12:40:08.107: Obtained a high priority EGL context
+dbus-daemon[245324]: [session uid=1000 pid=245324 pidfd=4] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=245325 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[245324]: [session uid=1000 pid=245324 pidfd=4] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 12:40:08.126: Added virtual monitor Meta-0
+libmutter-Message: 12:40:08.127: Using Wayland display name 'zero-pair-245320'
+OK tabs=2 panes=1 rows=2 selected=1
+
+(mutter:245325): libmutter-CRITICAL **: 12:40:08.683: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK tabs=2 panes=1 rows=1 selected=1
+
+(mutter:245325): libmutter-CRITICAL **: 12:40:08.887: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK tabs=2 panes=1 rows=2 selected=1
+
+(mutter:245325): libmutter-CRITICAL **: 12:40:09.089: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK selección de dos archivos en carpetas diferentes y regreso a la primera pestaña
+OK tabs=1 panes=2 rows=2 selected=1
+OK tree=true
+OK tabs=2 panes=2 rows=2 selected=1
+OK tabs=1 panes=2
+OK tabs=2 panes=2 rows=2 selected=1
+OK Sesión guardada
+OK tabs=2 panes=2 rows=2 selected=1 tree=true
+OK selected=2
+OK selected=0
+OK selected=1
+OK 2 entradas indexadas
+OK Índice · alp", 1
+OK rows=1
+OK Búsqueda guardada
+OK rows=2 selected=1
+OK beta.zip / ", 1
+OK beta.zip / nested
+OK Sesión guardada
+OK beta.zip / ", 1
+OK beta.zip / nested
+OK beta.zip / ", 1
+OK locations=None
+OK beta.zip / nested
+OK tabs=2
+OK beta.zip / nested
+OK rows=2 selected=1
+OK rows=1
+OK rows=0
+OK La ubicación ya no está disponible
+OK rows=1
+OK rows=1
+OK Índice · live", 1
+OK panel=Buscar e indexar items=7
+OK panel=¿Quitar la carpeta del índice?
+OK panel=Buscar e indexar items=5
+OK retirar del índice sin modificar la carpeta
+OK 2 entradas indexadas
+OK tabs=2 panes=1 rows=4 selected=1
+OK rows=4 selected=4
+OK rows=3 selected=1
+OK panel=Ya existen elementos
+OK panel=Comparar archivos · 1 de 3
+OK panel=Comparar archivos · 2 de 3
+OK panel=Ya existen elementos
+OK panel=Comparar archivos · 1 de 3
+OK panel=Confirmar transferencia
+OK decisiones individuales, cancelación sin escrituras y confirmación de reemplazo
+libmutter-Message: 12:40:23.646: Removed virtual monitor Meta-0
+A connection to the bus can't be made

@@ -1,0 +1,44 @@
+libmutter-Message: 12:40:23.728: Running Mutter (using mutter 51.2) as a Wayland display server
+libmutter-Message: 12:40:23.847: Added device '/dev/dri/renderD128' (nvidia-drm) using no mode setting.
+libmutter-Message: 12:40:23.848: Created gbm renderer for '/dev/dri/renderD128'
+libmutter-Message: 12:40:23.848: Boot VGA GPU /dev/dri/renderD128 selected as primary
+** Message: 12:40:23.849: Obtained a high priority EGL context
+dbus-daemon[245519]: [session uid=1000 pid=245519 pidfd=4] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=245520 comm="mutter --headless --wayland --no-x11 --virtual-mon")
+dbus-daemon[245519]: [session uid=1000 pid=245519 pidfd=4] Successfully activated service 'org.gtk.vfs.Daemon'
+libmutter-Message: 12:40:23.867: Added virtual monitor Meta-0
+libmutter-Message: 12:40:23.868: Using Wayland display name 'zero-pair-245515'
+OK properties
+OK settings
+OK open-with
+OK previous-versions
+OK folder-options
+OK map-network-location
+OK keyboard-shortcuts
+OK share
+OK search-settings
+OK add-network-location
+OK context-menu
+OK choose-details
+OK about
+OK manage-service-actions
+OK compress-to
+OK extract-all
+OK permissions
+OK checksums
+OK teclado
+OK new-link
+OK permissions
+OK compress-to
+OK extract-all
+
+(mutter:245520): libmutter-CRITICAL **: 12:40:32.517: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK share
+OK preview-pane
+
+(mutter:245520): libmutter-CRITICAL **: 12:40:32.708: meta_window_set_stack_position_no_sync: assertion 'window->stack_position >= 0' failed
+OK sources
+OK restaurar una copia sin sustituir la versión actual
+OK previous-versions
+wl_display_dispatch: Broken pipe
+libmutter-Message: 12:40:33.383: Removed virtual monitor Meta-0
+A connection to the bus can't be made
