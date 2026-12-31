@@ -1,6 +1,9 @@
-# OpenXplorer Zero
+# OpenXplorer Zero (experimental)
 
-Edición local experimental para Linux y Wayland. Se ejecuta junto a OpenXplorer. El lanzador de escritorio y la instalación original se mantienen intactos. **Las operaciones sobre archivos son reales.** Para experimentar con cambios, usa una carpeta de prueba.
+> [!WARNING]
+> Esta edición experimental para Linux y Wayland no sustituye a **[OpenXplorer](https://github.com/Maxdesigna7x/OpenXplorer)**, la versión que se mantiene para uso diario.
+
+Puedes ejecutar ambas versiones en paralelo. El lanzador de escritorio y la instalación original se mantienen intactos. **Las operaciones sobre archivos son reales.** Para experimentar con cambios, usa una carpeta de prueba.
 
 ![OpenXplorer Zero en modo oscuro con la carpeta Documentos en vista de detalles](results/zero.png)
 
