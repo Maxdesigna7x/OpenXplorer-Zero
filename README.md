@@ -2,6 +2,8 @@
 
 Edición local experimental para Linux y Wayland. Se ejecuta junto a OpenXplorer. El lanzador de escritorio y la instalación original se mantienen intactos. **Las operaciones sobre archivos son reales.** Para experimentar con cambios, usa una carpeta de prueba.
 
+![OpenXplorer Zero en modo oscuro con la carpeta Documentos en vista de detalles](results/zero.png)
+
 Desde Blood puedes abrir tu inicio o indicar una carpeta.
 
 ```bash
